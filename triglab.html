@@ -1,0 +1,392 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>TrigLab – Precalc Final Prep</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@600;800&family=Patrick+Hand&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f1ff;--card:#fff;--tx:#1d1745;--mu:#6c668f;--ac:#7c5cff;--ok:#12b76a;--no:#f04438;--bd:#e0d9ff;--soft:#f1eeff;--gbg:#fff;--gl:#e4defa;--sym:#7c5cff1c;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0920;--card:#17133a;--tx:#f2efff;--mu:#a9a4d8;--bd:#2f2a6a;--soft:#211c52;--gbg:#0f0c2b;--gl:#2a2566;--sym:#a78bff1c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b0920;--card:#17133a;--tx:#f2efff;--mu:#a9a4d8;--bd:#2f2a6a;--soft:#211c52;--gbg:#0f0c2b;--gl:#2a2566;--sym:#a78bff1c;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+body{margin:0;color:var(--tx);font:700 16px/1.5 Nunito,system-ui,sans-serif;min-height:100vh;background:radial-gradient(circle at 10% 0,#7c5cff33,transparent 40%),radial-gradient(circle at 95% 25%,#00c2ff2e,transparent 40%),var(--bg)}
+h1,h2,h3,.fd{font-family:Fredoka,Nunito,system-ui,sans-serif}
+main{max-width:980px;margin:auto;padding:14px 14px 60px;position:relative;z-index:1}
+.fl{position:fixed;inset:0;overflow:hidden;z-index:0;pointer-events:none}.fl span{position:absolute;font:700 3rem Fredoka,serif;color:var(--sym);animation:fl 14s linear infinite}
+@keyframes fl{from{transform:translateY(105vh) rotate(0)}to{transform:translateY(-15vh) rotate(360deg)}}
+.hero{display:flex;gap:18px;align-items:center;flex-wrap:wrap;background:linear-gradient(135deg,#6d4aff,#2d8cff 60%,#00d4ff);color:#fff;border-radius:28px;padding:26px;box-shadow:0 18px 40px #6d4aff55}
+.hero>div{flex:1 1 280px}.hero h1{margin:0;font-size:2.6rem;line-height:1.05}.hero p{margin:8px 0 0;opacity:.95;font-size:1.05rem}
+.hi{width:min(250px,100%);flex:0 0 auto;filter:drop-shadow(0 6px 14px #0003)}.spin{transform-origin:60px 60px;animation:sp 6s linear infinite}@keyframes sp{to{transform:rotate(-360deg)}}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.stat{flex:1 1 120px;background:var(--card);border:2px solid var(--bd);border-radius:18px;padding:10px 14px;display:flex;gap:10px;align-items:center}.stat b{font:700 1.5rem Fredoka;display:block;line-height:1}.stat small{color:var(--mu)}.stat i{font-size:1.8rem;font-style:normal}
+.chs{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:6px 0 18px}
+.cc{border:0;border-radius:22px;padding:14px;color:#fff;text-align:left;cursor:pointer;background:linear-gradient(145deg,var(--c),#0006 220%);background-color:var(--c);box-shadow:0 8px 20px #0003;transition:.2s;font:inherit;outline-offset:3px}
+.cc:hover{transform:translateY(-4px) rotate(-1deg)}.cc.on{outline:4px solid var(--c);transform:translateY(-4px)}
+.cc svg{width:70px;height:48px;display:block;margin-bottom:6px}.cc b{font:700 1.15rem Fredoka;display:block}.cc small{opacity:.9}
+.pb{height:7px;background:#fff4;border-radius:6px;margin-top:8px;overflow:hidden}.pb i{display:block;height:100%;background:#fff;border-radius:6px;transition:width .5s}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{background:var(--card);border:2px solid var(--bd);border-left:8px solid var(--c);border-radius:18px;padding:14px;text-align:left;font:inherit;color:var(--tx);cursor:pointer;transition:.18s;display:flex;gap:12px;align-items:center;animation:in .4s backwards}
+.card:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 10px 24px #0002}.card.done{background:#12b76a1c}
+.card .bd{width:44px;height:44px;border-radius:14px;background:var(--c);display:grid;place-items:center;font-size:1.4rem;flex:0 0 auto}.card b{display:block}.card small{color:var(--mu)}
+.back{background:none;border:0;color:var(--ac);font:inherit;font-weight:800;cursor:pointer;padding:6px 0}
+.top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}.top h2{margin:0;font-size:1.7rem}
+.stp{display:flex;gap:8px;margin:12px 0}.stp button{flex:1;border:0;border-radius:14px;padding:10px 6px;font:800 .95rem Nunito;cursor:pointer;background:var(--card);color:var(--mu);border:2px solid var(--bd)}.stp button.on{background:var(--c);color:#fff;border-color:transparent;box-shadow:0 6px 16px #0003}
+.pan{background:var(--card);border:2px solid var(--bd);border-radius:24px;padding:18px;animation:in .35s}
+.board{background:linear-gradient(160deg,#12303a,#0d1f2d);border:8px solid #8b5e3c;border-radius:18px;padding:16px 18px;color:#f4fff6;box-shadow:inset 0 0 30px #0008}
+.bt{font:700 1.3rem Fredoka;color:#ffe27a;margin-bottom:10px}
+.ln{display:flex;gap:12px;align-items:center;padding:8px 0 8px 14px;margin-left:8px;border-left:3px dashed #ffffff44;position:relative;animation:in .5s backwards}
+.ln:before{content:"";position:absolute;left:-8px;width:13px;height:13px;border-radius:50%;background:var(--c);border:2px solid #fff}
+.lb{flex:0 0 92px;font:700 .8rem Nunito;text-transform:uppercase;letter-spacing:.04em;background:#ffffff1e;border-radius:8px;padding:3px 8px;text-align:center;color:#bfe9ff}
+.mt{font:700 1.2rem/1.5 Fredoka,Nunito,sans-serif}
+.qb{background:var(--soft);border-radius:16px;padding:14px;font-size:1.15rem;margin-bottom:10px}
+.s{display:flex;gap:12px;align-items:flex-start;padding:10px 12px;margin:8px 0;background:var(--soft);border-radius:14px;animation:in .4s}
+.s>i{flex:0 0 30px;height:30px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font:700 .95rem Fredoka;font-style:normal}.s.fin{background:#12b76a22;border:2px solid var(--ok)}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
+.btn{border:0;border-radius:16px;padding:12px 20px;font:800 1rem Nunito;cursor:pointer;color:#fff;background:linear-gradient(135deg,var(--c),#2d8cff);box-shadow:0 8px 18px #0003;transition:.15s}.btn:hover{transform:translateY(-2px)}.btn.alt{background:var(--card);color:var(--tx);border:2px solid var(--bd);box-shadow:none}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.ch{display:grid;gap:10px;margin:10px 0}.gch{grid-template-columns:1fr 1fr}
+.opt{display:flex;gap:10px;align-items:center;text-align:left;background:var(--card);color:var(--tx);border:2px solid var(--bd);border-radius:16px;padding:10px 14px;font:inherit;cursor:pointer;transition:.15s}.opt:hover{border-color:var(--c);transform:scale(1.02)}.opt b{background:var(--soft);border-radius:9px;padding:2px 10px;font-family:Fredoka}
+.opt.ok{border-color:var(--ok);background:#12b76a2a}.opt.no{border-color:var(--no);background:#f044382a;animation:sk .3s}
+@keyframes sk{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.gr{width:100%;max-width:300px;border-radius:12px;display:block;margin:6px auto}
+.gl{stroke:var(--gl);stroke-width:.6}.ax{stroke:var(--mu);stroke-width:1.4}.cv{fill:none;stroke:#7c5cff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.cg{fill:none;stroke:#7c5cff;stroke-width:8;opacity:.18;stroke-linecap:round}
+svg text{fill:var(--mu);font:700 9px Nunito,sans-serif}
+.f{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;font-size:.92em}.f span:first-child{border-bottom:1.5px solid currentColor;padding:0 4px}
+.br{display:inline-block;border-left:3px solid var(--ac);padding-left:8px;vertical-align:middle}
+.msg{font:700 1.3rem Fredoka;margin:10px 0}.pop{font-size:2.6rem;animation:pp .7s}@keyframes pp{0%{transform:scale(0)}60%{transform:scale(1.5) rotate(15deg)}100%{transform:scale(1)}}
+
+.hero .btn{--c:#ffb020}.hero .btn.alt{background:#ffffff26;color:#fff;border-color:#fff6}.cv{stroke:url(#gg)}
+.think{font:700 1.2rem Fredoka;background:var(--soft);border-radius:14px;padding:10px 14px;margin-bottom:12px;border-left:6px solid var(--c)}
+.bp{background-color:#0d3270;background-image:linear-gradient(#ffffff14 1px,transparent 1px),linear-gradient(90deg,#ffffff14 1px,transparent 1px);background-size:22px 22px;border:3px solid #5aa9ff;border-radius:18px;padding:16px;color:#eaf3ff}
+.bp .qb{background:#ffffff1c;font:1.35rem 'Patrick Hand',Nunito,sans-serif;color:#fff}.bp .s{background:#ffffff14;border:1.5px dashed #8cc4ff;font:1.2rem 'Patrick Hand',Nunito,sans-serif}.bp .s>i{background:#5ad1ff;color:#06264f}.bp .s.fin{background:#ffe27a2e;border:2px solid #ffe27a}.bp .msg{color:#ffe27a}.bp .btn.alt{background:#ffffff1c;color:#fff;border-color:#8cc4ff}
+.nb{position:relative;overflow:hidden;background:#fffdf3 linear-gradient(#0000 31px,#a9d0ff 32px) 0 6px/100% 32px;color:#2a2a45;border-radius:14px;padding:16px 16px 16px 62px;box-shadow:0 8px 22px #0003;font:1.2rem/32px 'Patrick Hand',Nunito,sans-serif}
+.nb:before{content:"";position:absolute;left:48px;top:0;bottom:0;width:2px;background:#ff7b7b}.nb:after{content:"";position:absolute;left:10px;top:0;bottom:0;width:22px;background:radial-gradient(circle,#7a6a8a 6px,transparent 7px) 0 8px/22px 64px repeat-y}
+.nb .qb{background:#fff8c9;color:#2a2a45;font:1.35rem/1.5 'Patrick Hand',Nunito,sans-serif;box-shadow:2px 3px 0 #0002}.nb .opt{background:#fff;color:#2a2a45;border:2px solid #d9cfa6;font:1.2rem 'Patrick Hand',Nunito,sans-serif}.nb .opt b{background:#ffe27a;color:#2a2a45}.nb .opt.ok{background:#c9f5d9;border-color:#12b76a}.nb .opt.no{background:#ffd3cf;border-color:#f04438}
+.nb .s{background:#eef4ff;color:#2a2a45;line-height:1.4;font:1.15rem/1.4 'Patrick Hand',Nunito,sans-serif}.nb .s.fin{background:#c9f5d9}.nb .btn.alt{background:#fff;color:#2a2a45;border-color:#d9cfa6}.nb .top{margin-bottom:8px}.nb .top b{font-family:Fredoka}
+.dots{display:flex;gap:6px;margin-bottom:10px}.dots i{flex:1;height:10px;border-radius:6px;background:#0002}.dots i.ok{background:#12b76a}.dots i.no{background:#f04438}.dots i.cur{background:var(--c)}
+.res{text-align:center;padding:10px 0}.res .stars{font-size:3.2rem}
+.ti{background:linear-gradient(#2d3040,#14151f);border:6px solid #07080d;border-radius:26px;padding:16px;color:#eefaee;box-shadow:0 10px 24px #0005}
+.scr{background:#b9d7a6;color:#17300f;font:700 .95rem 'Courier New',monospace;border-radius:8px;padding:8px 12px;margin:8px 0 12px;box-shadow:inset 0 0 10px #0005}
+.tip{display:flex;gap:10px;margin:10px 0;align-items:flex-start;background:#ffffff0f;border-radius:12px;padding:10px}.tip>i{flex:0 0 28px;height:28px;border-radius:50%;background:#8be28b;color:#12301a;display:grid;place-items:center;font:700 .9rem Fredoka;font-style:normal}
+kbd{display:inline-block;background:linear-gradient(#5d627d,#3b3f55);color:#fff;border-bottom:3px solid #1d2030;border-radius:7px;padding:0 8px;margin:1px 2px;font:800 .85em Nunito,sans-serif;white-space:nowrap}
+.cf{position:fixed;font-size:1.7rem;pointer-events:none;z-index:9;left:50%;top:60%;animation:cf 1.1s ease-out forwards}@keyframes cf{to{transform:translate(var(--dx),var(--dy)) rotate(540deg);opacity:0}}
+</style></head><body><div class=fl><span style="left:5%;animation-delay:-0s;font-size:3rem">π</span><span style="left:22%;animation-delay:-4s;font-size:2.2rem">∑</span><span style="left:40%;animation-delay:-9s;font-size:3.4rem">√</span><span style="left:58%;animation-delay:-2s;font-size:2.6rem">θ</span><span style="left:74%;animation-delay:-7s;font-size:3rem">∞</span><span style="left:90%;animation-delay:-11s;font-size:2.4rem">∫</span><span style="left:32%;animation-delay:-12s;font-size:1.8rem">sin</span></div><main id="app"></main>
+<script>
+const $=s=>document.querySelector(s),R=(a,b)=>a+Math.floor(Math.random()*(b-a+1)),P=a=>a[R(0,a.length-1)],
+sh=a=>a.map(v=>[Math.random(),v]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]),
+sn=v=>v<0?'−'+-v:''+v,sg=v=>v<0?'− '+-v:'+ '+v,gd=(a,b)=>b?gd(b,a%b):Math.abs(a),
+fr=(a,b)=>{let d=gd(a,b);a/=d;b/=d;if(b<0){a=-a;b=-b}return b==1?sn(a):sn(a)+'/'+b},
+fv=(a,b)=>`<span class=f><span>${a}</span><span>${b}</span></span>`,
+pi=(a,b)=>{let d=gd(a,b);a/=d;b/=d;let t=(Math.abs(a)==1?'':Math.abs(a))+'π',s=a<0?'−':'';return b==1?s+t:s+fv(t,b)},
+lin=(a,b)=>(a==1?'x':a==-1?'−x':sn(a)+'x')+(b>0?' + '+b:b<0?' − '+-b:''),
+pl=c=>{let d=c.length-1,s='';c.forEach((v,i)=>{let e=d-i;if(!v)return;let t=Math.abs(v),x=e?'x'+(e>1?`<sup>${e}</sup>`:''):'';s+=(s?(v<0?' − ':' + '):(v<0?'−':''))+((t==1&&e)?'':t)+x});return s},
+mk=(c,w)=>{let u=[c];w.forEach(x=>{if(!u.includes(x))u.push(x)});u=sh(u.slice(0,4));return{ch:u,i:u.indexOf(c)}},
+mon=v=>'$'+v.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}),
+fp=(f,a,b,s=.1)=>{let p=[];for(let x=a;x<=b+1e-9;x+=s)p.push([x,f(x)]);return[p]},
+gr=(ps,r=[-6,6,-6,6],lb=1,w=240,h=180)=>{const m=22,[a,b,c,d]=r,W=w-2*m,H=h-2*m,X=x=>m+(x-a)/(b-a)*W,Y=y=>m+H-(y-c)/(d-c)*H,sx=Math.ceil((b-a)/12),sy=Math.ceil((d-c)/10);let s=`<rect width=${w} height=${h} rx=12 fill="var(--gbg)" /><defs><linearGradient id=gg gradientUnits=userSpaceOnUse x1=0 y1=0 x2=${w} y2=0><stop offset=0 stop-color=#7c5cff /><stop offset=1 stop-color=#00b7ff /></linearGradient></defs><clipPath id=cp><rect x=${m} y=${m} width=${W} height=${H} /></clipPath>`;
+for(let i=Math.ceil(a);i<=b;i++){s+=`<line x1=${X(i)} y1=${m} x2=${X(i)} y2=${h-m} class=gl />`;if(lb&&i%sx==0&&i)s+=`<text x=${X(i)} y=${Y(0)+11} text-anchor=middle>${i}</text>`}
+for(let j=Math.ceil(c);j<=d;j++){s+=`<line x1=${m} y1=${Y(j)} x2=${w-m} y2=${Y(j)} class=gl />`;if(lb&&j%sy==0&&j)s+=`<text x=${X(0)-4} y=${Y(j)+3} text-anchor=end>${j}</text>`}
+s+=`<line x1=${m-6} y1=${Y(0)} x2=${w-m+8} y2=${Y(0)} class=ax /><line x1=${X(0)} y1=${h-m+6} x2=${X(0)} y2=${m-8} class=ax /><path d="M${w-m+10} ${Y(0)}l-7-4v8z M${X(0)} ${m-10}l-4 7h8z" fill="var(--mu)" /><text x=${w-8} y=${Y(0)-5} text-anchor=end>x</text><text x=${X(0)+7} y=${m-4}>y</text><g clip-path="url(#cp)">`;
+ps.forEach(p=>{let q='',u=0;p.forEach(([x,y])=>{if(!isFinite(y)||y<c-.5||y>d+.5){u=0;return}q+=(u?'L':'M')+X(x).toFixed(1)+' '+Y(y).toFixed(1);u=1});s+=`<path d="${q}" class=cg /><path d="${q}" class=cv />`});
+return`<svg viewBox="0 0 ${w} ${h}" class=gr>${s}</g></svg>`},
+TR=[[3,4,5],[5,12,13],[8,15,17],[7,24,25],[20,21,29]];
+const T=[
+{c:1,t:'Is it a function?',k:'📈 Graph quiz',L:'A function is like a vending machine: press ONE button (x) and you always get ONE snack (y). Hold a ruler straight up-and-down and slide it across the graph. If it ever touches the graph in two places, it is NOT a function.',
+g:()=>{const h=R(-2,2),k=R(-2,2),r=R(2,4),ok=P([0,1])?fp(x=>Math.abs(x-h)+k-1,-6,6):fp(x=>.5*(x-h)**2+k-2,-6,6),
+cir=[Array.from({length:64},(_,i)=>[r*Math.cos(i/10),r*Math.sin(i/10)])],
+sd=[Array.from({length:81},(_,i)=>{let y=(i-40)/10;return[y*y/2-3+h,y]})],
+sa=[Array.from({length:81},(_,i)=>{let y=(i-40)/10;return[Math.abs(y)-2+h,y]})],
+G=[ok,cir,sd,sa].map(p=>gr(p));return{q:'Which graph shows a function?',gch:1,...mk(G[0],G.slice(1)),st:['Imagine drawing vertical lines through each graph at different x-values.','If the ruler ever touches a graph TWICE, that graph is not a function.','The circle and both sideways curves get touched twice – so they fail.','Only one graph is touched just once everywhere. That one is the function!']}}},
+{c:1,t:'Piecewise functions',k:'Evaluate f(x)',L:'A piecewise function has different rules for different x-values, like “if you are under 10 use rule A, otherwise rule B”. First check which rule your x fits. Then use ONLY that rule.',
+g:()=>{const a=R(2,5),b=R(2,8),c=R(1,3),d=R(5,15),x=-R(b+2,b+9),v=-a*Math.abs(x+b);
+return{q:`Find f(${x}) for f(x) = <span class=br>−${a}|x + ${b}| &nbsp;if x &lt; ${c}<br>−${d} &nbsp;if x ≥ ${c}</span>`,...mk(''+v,[''+a*Math.abs(x+b),''+-d,''+-a*(Math.abs(x)+b),''+-a*Math.abs(x-b),''+(v-a)]),
+st:[`Is ${x} less than ${c}? Yes, so use the TOP rule.`,`f(${x}) = −${a}|(${x}) + ${b}|`,`= −${a}|${x+b}|`,`Absolute value makes it positive: |${x+b}| = ${Math.abs(x+b)}`,`= −${a} × ${Math.abs(x+b)}`,`= ${v}`]}}},
+{c:1,t:'Zeros of a quadratic',k:'Factor it',L:'Zeros are the x-values that make the answer 0, where the graph touches the floor (the x-axis). Factor into two parentheses, then set each one equal to 0.',
+g:()=>{let r1,r2;do{r1=R(2,12);r2=-R(2,12)}while(-r2==r1);const B=-(r1+r2),C=r1*r2,pr=(a,b)=>a<b?`${sn(a)}, ${sn(b)}`:`${sn(b)}, ${sn(a)}`;
+return{q:`Find the zero(s) of f(x) = x<sup>2</sup> ${sg(B)}x ${sg(C)}`,...mk(pr(r1,r2),[pr(-r1,-r2),pr(r1,-r2),pr(-r1,r2),pr(B,C)]),
+st:[`Find two numbers that multiply to ${C} and add to ${B}.`,`They are ${sn(-r1)} and ${sn(-r2)}.`,`f(x) = (x ${sg(-r1)})(x ${sg(-r2)})`,`Set each parenthesis to 0:`,`x ${sg(-r1)} = 0 → x = ${r1}`,`x ${sg(-r2)} = 0 → x = ${r2}`]}}},
+{c:1,t:'Graph of |x − h| + k',k:'📈 Graph quiz',L:'|x| makes a V shape. In y = |x − h| + k the tip of the V (the vertex) sits at (h, k). The number inside the bars moves it the OPPOSITE way you expect; the number outside moves it up or down.',
+g:()=>{const h=P([-3,-2,-1,1,2,3]),k=P([-3,-2,-1,1,2,3]),G=[[h,k],[-h,k],[h,-k],[-h,-k]].map(([a,b])=>gr(fp(x=>Math.abs(x-a)+b,-6,6)));
+return{q:`Which graph is y = |x ${sg(-h)}| ${sg(k)}?`,gch:1,...mk(G[0],G.slice(1)),st:[`In y = |x − h| + k the vertex is (h, k).`,`Inside: x ${sg(-h)} means h = ${h}.`,`Outside: ${sg(k)} means k = ${k}.`,`So the V’s tip is at (${h}, ${k}).`,`Pick the graph whose tip is at (${h}, ${k}).`]}}},
+{c:1,t:'Composition f(g(x))',k:'Function of a function',L:'(f∘g)(x) means “do g first, then feed the answer into f”, like socks first, THEN shoes. Replace every x inside f with the whole g.',
+g:()=>{const a=R(2,5),b=P([-5,-4,-3,-2,2,3,4,5]),c=R(2,4),d=P([-6,-4,-3,-2,2,3,5,6]);
+return{q:`If f(x) = ${lin(a,b)} and g(x) = ${lin(c,d)}, find (f∘g)(x).`,...mk(lin(a*c,a*d+b),[lin(a*c,c*b+d),lin(a+c,b+d),lin(a*c,a*d-b),lin(a*c,a+d+b),lin(a*c,a*d+b+2),lin(a*c,a*d+b-2)]),
+st:[`(f∘g)(x) = f( g(x) )`,`= f( ${lin(c,d)} )`,`= ${a}( ${lin(c,d)} ) ${sg(b)}`,`= ${a*c}x ${sg(a*d)} ${sg(b)}`,`= ${lin(a*c,a*d+b)}`]}}},
+{c:1,t:'Inverse of a√x + b',k:'Undo the function',L:'An inverse undoes a function, like tying then untying a shoe. Swap x and y, then solve for y by undoing things in reverse order.',
+g:()=>{const a=R(2,4),b=P([-5,-4,-3,-2,2,3,4,5]),t=sg(-b);
+return{q:`Find the inverse of f(x) = ${a}√x ${sg(b)}`,...mk(`f<sup>−1</sup>(x) = ((x ${t})/${a})<sup>2</sup>`,[`f<sup>−1</sup>(x) = ((x ${sg(b)})/${a})<sup>2</sup>`,`f<sup>−1</sup>(x) = (x ${t})/${a}<sup>2</sup>`,`f<sup>−1</sup>(x) = ${a}(x ${t})<sup>2</sup>`]),
+st:[`y = ${a}√x ${sg(b)}`,`Swap x and y: x = ${a}√y ${sg(b)}`,`Subtract: x ${t} = ${a}√y`,`Divide by ${a}: (x ${t})/${a} = √y`,`Square both sides: y = ((x ${t})/${a})<sup>2</sup>`]}}},
+{c:1,t:'Evaluate a quadratic',k:'Plug in a number',g:()=>{const a=R(1,4)*P([1,-1]),b=R(1,7)*P([1,-1]),c=R(2,9)*P([1,-1]),k=-R(2,6),v=a*k*k+b*k+c;
+return{q:`Find f(${k}) for f(x) = ${pl([a,b,c])}`,...mk(''+v,[''+(a*k*k-b*k+c),''+(-a*k*k+b*k+c),''+(a*k*k+b*k-c),''+(a*k*k*k+b*k+c),''+(v+2)]),
+st:[`Put ${k} in every x spot, using ( ):`,`f(${k}) = ${sn(a)}(${k})² ${sg(b)}(${k}) ${sg(c)}`,`Square FIRST: (${k})² = ${k*k}`,`= ${sn(a)}(${k*k}) ${sg(b)}(${k}) ${sg(c)}`,`= ${a*k*k} ${sg(b*k)} ${sg(c)}`,`f(${k}) = ${v}`]}}},
+{c:1,t:'Shifting √x',k:'Transformations',g:()=>{const h=R(2,6),k=R(1,5),dx=P([1,-1]),dy=P([1,-1]),E=(x,y)=>`f(x) = √(x ${sg(-x*h)}) ${sg(y*k)}`;
+return{q:`The function f(x) = √x is shifted ${dx>0?'right':'left'} ${h} units and ${dy>0?'up':'down'} ${k} units. Which equation is it?`,...mk(E(dx,dy),[E(-dx,dy),E(dx,-dy),E(-dx,-dy)]),
+st:[`Shift ${dx>0?'RIGHT':'LEFT'} ${h}: change x into (x ${sg(-dx*h)}) inside the root`,`Remember: right = MINUS inside, left = PLUS inside`,`Shift ${dy>0?'UP':'DOWN'} ${k}: add ${sg(dy*k)} outside`,`f(x) = √(x ${sg(-dx*h)}) ${sg(dy*k)}`]}}},
+{c:1,t:'Greatest integer shifts',k:'Transformations',g:()=>{const p=P([-1,1])*R(2,9),s=P([-1,1])*R(2,9),D=(a,b)=>`${a>0?'left':'right'} ${Math.abs(a)} units, ${b>0?'up':'down'} ${Math.abs(b)} units`;
+return{q:`Given f(x) = [[x]], what translations turn it into h(x) = [[x ${sg(p)}]] ${sg(s)}?`,...mk(D(p,s),[D(-p,s),D(p,-s),D(-p,-s)]),
+st:[`Inside the bracket: x ${sg(p)} → ${p>0?'LEFT':'RIGHT'} ${Math.abs(p)} (inside is opposite!)`,`Outside: ${sg(s)} → ${s>0?'UP':'DOWN'} ${Math.abs(s)}`,`Answer: ${D(p,s)}`]}}},
+{c:1,t:'One-sided limits',k:'lim x → c',g:()=>{const a=R(2,5),b=R(2,8),c=R(1,3),d=R(5,15),sd=P([1,-1]),L=-a*(c+b),v=sd>0?-d:L;
+return{q:`Find lim<sub>x→${c}${sd>0?'+':'−'}</sub> f(x) for f(x) = <span class=br>−${a}|x + ${b}| &nbsp;if x &lt; ${c}<br>−${d} &nbsp;if x ≥ ${c}</span>`,...mk(''+v,[''+(sd>0?L:-d),''+-L,''+d,''+(-a*(c-b)),''+(v+3),''+(v-4)]),
+st:[`x → ${c}${sd>0?'⁺':'⁻'} means x comes from the ${sd>0?'RIGHT (a bit bigger than '+c+')':'LEFT (a bit smaller than '+c+')'}`,`That uses the ${sd>0?'BOTTOM rule (x ≥ '+c+')':'TOP rule (x < '+c+')'}`,sd>0?`The bottom rule is just the number −${d}`:`Plug ${c} in: −${a}|${c} + ${b}| = −${a}(${c+b})`,`Limit = ${v}`]}}},
+{c:1,t:'Types of discontinuity',k:'Which has an infinite break?',g:()=>{const h=R(2,9),a=R(2,4),b=a+R(1,3),O=[fv(1,`x − ${h}`),fv(`x<sup>2</sup> − ${h*h}`,`x − ${h}`),`<span class=br>${a} if x &lt; 0<br>${b} if x ≥ 0</span>`,`x<sup>3</sup> − ${h}x`].map(x=>'f(x) = '+x);
+return{q:'Which function has an infinite discontinuity?',...mk(O[0],O.slice(1)),st:[`Infinite break = a vertical wall: bottom becomes 0 but top does NOT`,`${fv(1,'x − '+h)}: bottom is 0 at x = ${h}, top is 1 → wall ✅`,`${fv('x<sup>2</sup> − '+h*h,'x − '+h)}: top = (x−${h})(x+${h}) cancels → only a HOLE`,`The two-piece function JUMPS, no wall`,`The polynomial has no breaks at all`]}}},
+{c:1,t:'Limits at infinity',k:'lim x → ∞',g:()=>{const a=R(2,9),b=R(1,9),c=R(1,9);
+return{q:`What is lim<sub>x→∞</sub> g(x) for g(x) = ${fv(`${a}x − ${b}`,`x + ${c}`)}?`,...mk(''+a,['0','∞','−∞',''+b,fr(-b,c)]),st:[`Top power: x¹. Bottom power: x¹ → the powers are EQUAL`,`Limit = front number on top ÷ front number on bottom`,`= ${a} ÷ 1`,`= ${a}`]}}},
+{c:1,t:'Average rate of change',k:'Word problem',g:()=>{const b=R(40,100),c=R(2,9),t1=R(1,2),t2=t1+2,h=t=>-16*t*t+b*t+c,v=(h(t2)-h(t1))/2,f=x=>(+x.toFixed(1))+' ft/sec';
+return{q:`The height of a flare is h(t) = −16t<sup>2</sup> + ${b}t + ${c} feet after t seconds. Find its average speed from ${t1} to ${t2} seconds.`,...mk(f(v),[f(h(t2)-h(t1)),f((h(t2)+h(t1))/2),f(h(t2)/t2),f(v+16)]),
+st:[`Average rate = (h(${t2}) − h(${t1})) ÷ (${t2} − ${t1})`,`h(${t1}) = −16(${t1})² + ${b}(${t1}) + ${c} = ${h(t1)}`,`h(${t2}) = −16(${t2})² + ${b}(${t2}) + ${c} = ${h(t2)}`,`(${h(t2)} − ${h(t1)}) ÷ ${t2-t1} = ${h(t2)-h(t1)} ÷ ${t2-t1}`,`= ${f(v)}`]}}},
+{c:1,t:'Inverse word problem',k:'Savings & paychecks',g:()=>{const p=P([10,15,20,25]),d=R(2,9)*5,r=(p/100).toFixed(2),F=x=>`f(x) = ${x}`;
+return{q:`Aida saves ${p}% of every paycheck plus $${d}. What function finds her paycheck from the amount she saves?`,...mk(F(`(x − ${d}) ÷ ${r}`),[F(`(${d} − x) ÷ ${r}`),F(`${r}x + ${d}`),F(`${r}x − ${d}`)]),
+st:[`Savings: s = ${r}·x + ${d}  (x = paycheck)`,`We want x by itself, so undo the steps`,`Subtract ${d}: s − ${d} = ${r}x`,`Divide by ${r}: x = (s − ${d}) ÷ ${r}`,`Rename s as x: f(x) = (x − ${d}) ÷ ${r}`]}}},
+{c:2,t:'End behavior',k:'Where do the arms point?',L:'End behavior asks where the arms of the graph point on the far left and far right. Look ONLY at the term with the biggest power. Even power: both arms go the same way. Odd power: opposite ways. A negative number in front flips it upside down.',
+g:()=>{const n=R(2,5),a=P([1,-1])*R(1,5),p=R(1,6)*P([1,-1]),q=R(1,6)*P([1,-1]),co=[a,p,0,0,0,0].slice(0,n);co[n]=q;
+const rt=a>0?'∞':'−∞',lf=(a>0)==(n%2==0)?'∞':'−∞',o=x=>x=='∞'?'−∞':'∞',f=(l,r)=>`as x → −∞, f(x) → ${l}<br>as x → ∞, f(x) → ${r}`;
+return{q:`Which describes the end behavior of f(x) = ${pl(co)}?`,...mk(f(lf,rt),[f(o(lf),rt),f(lf,o(rt)),f(o(lf),o(rt))]),
+st:[`Biggest-power term: ${pl([a,...Array(n).fill(0)])}`,`Power ${n} is ${n%2?'ODD → arms point opposite ways':'EVEN → arms point the same way'}.`,`Front number ${a} is ${a>0?'positive → right arm goes UP (∞)':'negative → right arm goes DOWN (−∞)'}.`,`Right side: f(x) → ${rt}`,`Left side: f(x) → ${lf}`]}}},
+{c:2,t:'Remainder (synthetic division)',k:'Divide by (x − k)',L:'Synthetic division is a speed-trick for dividing by (x − k). Write the coefficients, bring the first number down, multiply by k, add, and repeat. The very last number is the remainder (the leftover).',
+g:()=>{const k=P([-3,-2,-1,1,2,3]),c=[1,R(-6,6),R(-6,6),R(-9,9)],ac=[1],st=[`Divisor x ${sg(-k)} → use k = ${k}.`,`Write the coefficients: ${c.map(sn).join(', ')}`,`Bring down the 1.`];
+for(let i=1;i<4;i++){let m=ac[i-1]*k;ac[i]=c[i]+m;st.push(`${sn(ac[i-1])} × ${sn(k)} = ${sn(m)}; then ${sn(c[i])} + (${sn(m)}) = ${sn(ac[i])}`)}
+const rem=ac[3],pv=z=>((c[0]*z+c[1])*z+c[2])*z+c[3];st.push(`The last number is the remainder: ${rem}.`);
+return{q:`Find the remainder when ${pl(c)} is divided by (x ${sg(-k)}).`,...mk(''+rem,[''+pv(-k),''+-rem,''+(rem+k),''+(rem-k),''+(rem+1),''+(rem-2)]),st}}},
+{c:2,t:'Horizontal asymptote',k:'Compare the powers',L:'A horizontal asymptote is an invisible flat line the graph gets super close to far away. Compare the highest powers: same power top and bottom → divide the front numbers; bigger on the bottom → y = 0.',
+g:()=>{let a,d;do{a=R(2,9);d=R(1,5)}while(a==d||gd(a,d)==a);const b=R(1,8),e=R(2,9);
+return{q:`What is the horizontal asymptote of f(x) = ${fv(`${a}x<sup>2</sup> − ${b}`,`${d}x<sup>2</sup> + ${e}`)}?`,...mk('y = '+fr(a,d),['y = 0','y = '+fr(d,a),'y = '+a,'y = '+fr(-a,d),'y = '+(a+d)]),
+st:[`Top highest power: x² . Bottom highest power: x² .`,`The powers are EQUAL.`,`So divide the front numbers: ${a} ÷ ${d}`,`y = ${fr(a,d)}`]}}},
+{c:2,t:'Zeros & turning points',k:'Use the degree',g:()=>{const n=R(3,6),co=[R(1,5),R(1,6)*P([1,-1]),R(1,6)*P([1,-1]),R(1,9)*P([1,-1]),R(1,9)*P([1,-1]),R(1,9)*P([1,-1]),R(1,9)].slice(0,n+1),z=P([0,1]),a=z?n:n-1;
+return{q:`What is the greatest possible number of ${z?'real zeros':'turning points'} of f(x) = ${pl(co)}?`,...mk(''+a,[''+(a+1),''+(a-1),''+(n+2),''+(a+2)]),st:[`Find the degree (biggest power): ${n}`,z?`A degree-${n} polynomial has AT MOST ${n} real zeros`:`Turning points are at most (degree − 1) = ${n} − 1`,`Answer: ${a}`]}}},
+{c:2,t:"Descartes' Rule of Signs",k:'Count sign changes',g:()=>{const n=R(3,5),co=[1];for(let i=1;i<=n;i++)co.push(P([1,-1])*R(1,6));let p=0;for(let i=1;i<=n;i++)if(co[i]*co[i-1]<0)p++;
+const f=q=>{const r=[];for(let v=q;v>=0;v-=2)r.push(v);return r.join(' or ')};
+return{q:`According to Descartes’ Rule of Signs, how many positive real zeros could f(x) = ${pl(co)} have?`,...mk(f(p),[f(p+1),f(p+2),f(p+3),'only '+p]),st:[`Write the signs from left to right: ${co.map(v=>v>0?'+':'−').join(' ')}`,`Count the sign changes: ${p}`,`Positive zeros = ${p}, or ${p} minus 2, minus 2 again… (stop at 0 or 1)`,`Answer: ${f(p)}`]}}},
+{c:2,t:'Possible rational zeros',k:'p over q',g:()=>{const a=P([2,3,4,6]),c=P([6,8,10,12,14,15,21]),dv=n=>[1,2,3,4,5,6,7,8,9,10,12,14,15,21].filter(d=>n%d==0),pc=dv(c),qa=dv(a),q=Math.max(...qa);let bad=2;while(c%bad==0||gd(bad,q)>1)bad++;
+const ok=[];pc.forEach(p=>qa.forEach(r=>{if(r>1&&gd(p,r)==1)ok.push(fv(p,r))}));pc.forEach(p=>ok.push(''+p));
+return{q:`Which is NOT a possible rational zero of f(x) = ${pl([a,R(2,9),-R(2,9),-c])}?`,...mk(fv(bad,q),sh(ok).slice(0,3)),
+st:[`Rational zero test: every possible zero = p / q`,`p = factors of the last number ${c}: ${pc.join(', ')}`,`q = factors of the first number ${a}: ${qa.join(', ')}`,`Only p/q with p from the first list and q from the second can work`,`${bad} is NOT a factor of ${c}, so ${bad}/${q} is not allowed ✅`]}}},
+{c:2,t:'Build a polynomial from zeros',k:'Zeros → function',g:()=>{const p=R(2,6),q=R(1,5),F=(a,b,c)=>`f(x) = x<sup>3</sup> ${sg(a)}x<sup>2</sup> ${sg(b)}x ${sg(c)}`,B=q*q,C=p*q*q;
+return{q:`Find the polynomial of least degree with real coefficients that has zeros −${p}, ${q}i, and −${q}i.`,...mk(F(p,B,C),[F(-p,B,-C),F(p,-B,C),F(p,B,-C),F(-p,-B,C)]),
+st:[`Zeros give factors: (x + ${p}), (x − ${q}i), (x + ${q}i)`,`Multiply the pair: (x − ${q}i)(x + ${q}i) = x² − ${B}i² = x² + ${B}`,`Now multiply: (x + ${p})(x² + ${B})`,`= x³ + ${p}x² + ${B}x + ${C}`,`${F(p,B,C)}`]}}},
+{c:2,t:'Positive intervals',k:'Where is f(x) > 0?',g:()=>{const p=R(2,6),q=R(2,7),I=(a,b)=>`(${a}, ${b})`;
+return{q:`Which interval(s) make f(x) = (x + ${p})(x − ${q}) positive?`,...mk(`(−∞, −${p}) or (${q}, ∞)`,[I('−'+p,q),`(−∞, −${p})`,`(${q}, ∞)`]),
+st:[`Zeros: x = −${p} and x = ${q}`,`They cut the number line into 3 parts`,`Test x = ${q+1} (right): (+)(+) = positive ✅`,`Test x = 0 (middle): (+)(−) = negative ❌`,`Test x = −${p+1} (left): (−)(−) = positive ✅`,`Answer: (−∞, −${p}) or (${q}, ∞)`]}}},
+{c:2,t:'Rational equations',k:'Clear the fraction',g:()=>{const k=R(2,12),a=R(2,6),b=R(1,5),d=R(1,4),F=v=>'x = '+v;
+return{q:`Solve ${fv(k,`x − ${a}`)} + ${b} = ${b+d}.`,...mk(F(fr(a*d+k,d)),[F(fr(a*d-k,d)),F(fr(k,d)),F(fr(a+k,d)),F(fr(k+d,a))]),
+st:[`Start: ${k}/(x − ${a}) + ${b} = ${b+d}`,`Subtract ${b}: ${k}/(x − ${a}) = ${d}`,`Multiply by (x − ${a}): ${k} = ${d}(x − ${a})`,`Divide by ${d}: x − ${a} = ${fr(k,d)}`,`x = ${a} + ${fr(k,d)} = ${fr(a*d+k,d)}`]}}},
+{c:3,t:'Exponential graphs',k:'📈 Graph quiz',L:'Exponential graphs shoot up (growth) or slide toward the floor (decay). In y = b^x + k with b bigger than 1, the graph climbs to the right. The k lifts or drops the “floor” line, y = k, which the graph never touches.',
+g:()=>{const b=P([2,3]),k=P([-2,-1,1,2]),F=(s,t)=>gr(fp(x=>b**(s*x)+t,-4,4,.05),[-4,4,-5,7]),G=[F(1,k),F(-1,k),F(1,-k),F(-1,-k)];
+return{q:`Which graph is y = ${b}<sup>x</sup> ${sg(k)}?`,gch:1,...mk(G[0],G.slice(1)),st:[`Base ${b} is bigger than 1 → the graph RISES going right.`,`The ${sg(k)} moves the floor (asymptote) to y = ${k}.`,`On the far left the graph flattens out along y = ${k}.`,`Pick the graph that rises to the right and flattens at y = ${k}.`]}}},
+{c:3,t:'Continuous compound interest',k:'A = Pe^(rt)',L:'Money that grows non-stop uses A = Pe^(rt). P = money you start with, r = rate as a decimal (4% becomes 0.04), t = years, and e ≈ 2.718 is a special number on your calculator.',
+g:()=>{const P0=R(2,9)*1000,r=R(30,70)/10,t=R(5,12),i=r/100,A=P0*Math.exp(i*t);
+return{q:`Find the balance after ${t} years if ${mon(P0).slice(0,-3)} is invested at ${r}% compounded continuously.`,...mk(mon(A),[mon(P0*(1+i)**t),mon(P0*(1+i*t)),mon(P0*Math.exp(i)),mon(P0*Math.exp(r*t/10))]),
+st:[`Formula: A = Pe<sup>rt</sup>`,`P = ${P0}, r = ${r}% = ${i}, t = ${t}`,`rt = ${i} × ${t} = ${(i*t).toFixed(3)}`,`A = ${P0} · e<sup>${(i*t).toFixed(3)}</sup>`,`e<sup>${(i*t).toFixed(3)}</sup> ≈ ${Math.exp(i*t).toFixed(4)}`,`A ≈ ${mon(A)}`]}}},
+{c:3,t:'Exponent form → log form',k:'b^p = m',L:'A logarithm asks “what power?”. log base b of m = p means b to the power p equals m. The base stays the base, and the exponent becomes the answer.',
+g:()=>{const b=P([2,3,4,5]),p=R(2,4),ng=P([0,1]),e=ng?-p:p,m=ng?fv(1,b**p):''+b**p,L=(B,x,y)=>`log<sub>${B}</sub> ${x} = ${y}`;
+return{q:`Write ${b}<sup>${sn(e)}</sup> = ${m} in logarithmic form.`,...mk(L(b,m,sn(e)),[L(sn(e),m,b),L(b,sn(e),m),L(m,b,sn(e)),L(m,sn(e),b),L(b,m,sn(-e)),L(b,m,sn(e+1))]),
+st:[`Start: ${b}<sup>${sn(e)}</sup> = ${ng?'1/'+b**p:b**p}`,`The BASE is ${b} → it goes at the bottom of log.`,`The EXPONENT ${sn(e)} is what the log equals.`,`${L(b,m,sn(e))}`]}}},
+{c:3,t:'Solve a^(x−k) = m',k:'Take the log of both sides',L:'To grab an exponent that is stuck up high, take the log (ln) of both sides, because the exponent then drops down front. After that it is just an ordinary equation.',
+g:()=>{let a=P([2,3,4,5]),k=R(1,4),m,z=1;do{m=R(2,9);z=Math.log(m)/Math.log(a)}while(Math.abs(z-Math.round(z))<1e-9);const x=z+k,f=v=>'x ≈ '+v.toFixed(3);
+return{q:`Solve ${a}<sup>x − ${k}</sup> = ${m}. Round to 3 decimals.`,...mk(f(x),[f(z),f(z-k),f(k-z),f(m/a+k),f(z*k),f(x+1)]),
+st:[`${a}<sup>x − ${k}</sup> = ${m}`,`Take ln of both sides: (x − ${k}) ln ${a} = ln ${m}`,`Divide: x − ${k} = ln ${m} ÷ ln ${a}`,`x − ${k} ≈ ${z.toFixed(4)}`,`Add ${k}: x ≈ ${x.toFixed(3)}`]}}},
+{c:3,t:'Doubling time',k:'How long to double?',L:'Doubling means the money becomes 2P. Put 2P in A = Pe^(rt), cancel the P, and take ln: t = ln 2 ÷ r. Remember r is a decimal!',
+g:()=>{const r=R(3,9),t=Math.LN2/(r/100),f=v=>v.toFixed(1)+' years';
+return{q:`How long will an investment take to double at ${r}% interest compounded continuously?`,...mk(f(t),[f(72/r),f(100/r),f(200/r),f(Math.LN2/r)]),
+st:[`Doubling: 2P = Pe<sup>rt</sup>`,`Cancel P: 2 = e<sup>rt</sup>`,`Take ln: ln 2 = rt`,`r = ${r}% = ${r/100}`,`t = ln 2 ÷ ${r/100}`,`t ≈ ${f(t)}`]}}},
+{c:3,t:'Condense logs',k:'Log rules',L:'Log rules: a number in front jumps up to become a power; + logs multiply; − logs divide. To condense, first move the front numbers up as powers, then combine from left to right.',
+g:()=>{const a=R(2,9),p=R(2,4),q=R(2,4),Y=`y<sup>${q}</sup>`,X=`x<sup>${p}</sup>`,L=s=>'ln '+s;
+return{q:`Condense: ln ${a} − ${p} ln x + ${q} ln y`,...mk(L(fv(a+Y,X)),[L(fv(Y,a+X)),L(`(${a}${X}${Y})`),L(fv(a+Y,p+'x'))]),
+st:[`Move front numbers up: ln ${a} − ln ${X} + ln ${Y}`,`A minus means divide: ln(${a} ÷ ${X})`,`A plus means multiply: ln(${a} ÷ ${X} × ${Y})`,`= ${L(fv(a+Y,X))}`]}}},
+{c:3,t:'Exponential growth (yearly %)',k:'P(1 + r)^t',g:()=>{const P0=R(4,9)*100,r=R(3,9),t=R(6,12),q=1+r/100,A=P0*q**t,f=v=>''+Math.round(v);
+return{q:`A deer population of ${P0} grows ${r}% every year. Predict the population after ${t} years.`,...mk(f(A),[f(P0*(1+r/100*t)),f(P0*Math.exp(r/100*t)),f(P0*q**(t-1)),f(A+r*10)]),
+st:[`Growth formula: A = P(1 + r)<sup>t</sup>`,`P = ${P0}, r = ${r}% = ${r/100}, t = ${t}`,`1 + r = ${q.toFixed(2)}`,`(${q.toFixed(2)})<sup>${t}</sup> ≈ ${(q**t).toFixed(4)}`,`A ≈ ${P0} × ${(q**t).toFixed(4)} ≈ ${f(A)}`]}}},
+{c:3,t:'Evaluate a logarithm',k:'What power?',g:()=>{const b=P([2,3,4,5,9]),p=R(2,4),ng=P([0,1]),e=ng?-p:p,v=ng?fv(1,b**p):''+b**p;
+return{q:`Evaluate log<sub>${b}</sub> ${v}`,...mk(sn(e),[sn(-e),fr(1,e),fr(1,-e),''+b**p]),st:[`Ask: ${b} to WHAT power gives ${ng?'1/'+b**p:b**p}?`,`${b}<sup>${p}</sup> = ${b**p}`,ng?`1/${b**p} = ${b}<sup>−${p}</sup> (flipping makes the power negative)`:`So the power is ${p}`,`log<sub>${b}</sub> ${v} = ${sn(e)}`]}}},
+{c:3,t:'Change of base',k:'log(N) ÷ log(b)',g:()=>{const b=R(2,7),N=R(20,90),v=Math.log(N)/Math.log(b),f=x=>x.toFixed(3);
+return{q:`Evaluate log<sub>${b}</sub> ${N} to 3 decimals.`,...mk(f(v),[f(Math.log(b)/Math.log(N)),f(Math.log(N)*Math.log(b)),f(Math.log(N)/b),f(v+1)]),st:[`Change of base: log<sub>b</sub> N = ln N ÷ ln b`,`= ln ${N} ÷ ln ${b}`,`ln ${N} ≈ ${Math.log(N).toFixed(4)} and ln ${b} ≈ ${Math.log(b).toFixed(4)}`,`≈ ${f(v)}`]}}},
+{c:3,t:'Solve e^(cx) = m',k:'Use ln',g:()=>{const c=R(2,5),m=R(10,60),x=Math.log(m)/c,f=v=>'x ≈ '+v.toFixed(3);
+return{q:`Solve e<sup>${c}x</sup> = ${m}. Round to 3 decimals.`,...mk(f(x),[f(Math.log(m)*c),f(m/c),f(Math.log(m/c)),f(x+1)]),st:[`e<sup>${c}x</sup> = ${m}`,`Take ln of both sides: ${c}x = ln ${m}`,`ln and e undo each other, so the exponent comes down`,`x = ln ${m} ÷ ${c} ≈ ${f(x).slice(4)}`]}}},
+{c:3,t:'Log equations with ln',k:'Check your answers!',g:()=>{const r=R(3,8),k=R(1,r-1),s=k-r,m=r*(r-k);
+return{q:`Solve ln x + ln(x − ${k}) = ln ${m}.`,...mk(''+r,[`${r}, ${sn(s)}`,`${sn(s)}`,`${m}`,`${r+k}`]),st:[`Combine: ln[x(x − ${k})] = ln ${m}`,`Drop the ln: x(x − ${k}) = ${m}`,`x² − ${k}x − ${m} = 0 → (x − ${r})(x + ${r-k}) = 0`,`Possible answers: x = ${r} or x = ${sn(s)}`,`CHECK: ln of a negative number is impossible, so x = ${sn(s)} is rejected`,`x = ${r}`]}}},
+{c:3,t:'Compare exponential graphs',k:'Shift & stretch',g:()=>{const a=R(2,4),h=R(2,5),D=(x,y)=>`shifted ${x} ${h} units and expanded vertically by a factor of ${y}`;
+return{q:`Given f(x) = e<sup>x</sup> and g(x) = ${a}e<sup>x − ${h}</sup>, how does the graph of g compare to the graph of f?`,...mk(D('right',a),[D('left',a),`shifted right ${a} units and expanded vertically by a factor of ${h}`,`shifted right ${h} units and up ${a} units`]),st:[`g(x) = ${a}·e<sup>x − ${h}</sup>`,`x − ${h} inside → shift RIGHT ${h}`,`${a} multiplying outside → stretch vertically by ${a}`,`Answer: ${D('right',a)}`]}}},
+{c:3,t:'How much to invest?',k:'Solve for P',g:()=>{const r=P([3,4,5,6,7]),t=R(3,8),A=P([1000,2000,5000]),q=1+r/100,v=A/q**t,f=x=>'$'+Math.round(x);
+return{q:`How much must you invest at ${r}% yearly interest to have $${A} after ${t} years?`,...mk(f(v),[f(A*(1-r/100*t)),f(A/(1+r/100*t)),f(A*q**t),f(A-r*t*10)]),st:[`Formula: A = P(1 + r)<sup>t</sup>`,`Solve for P: P = A ÷ (1 + r)<sup>t</sup>`,`P = ${A} ÷ (${q.toFixed(2)})<sup>${t}</sup>`,`(${q.toFixed(2)})<sup>${t}</sup> ≈ ${(q**t).toFixed(4)}`,`P ≈ ${f(v)}`]}}},
+{c:3,t:'Solve with logs on both sides',k:'x² problems',g:()=>{const b=P([2,3,4,5]),a=R(2,5),s=R(3,9),c=a*s*s,X=a*s;
+return{q:`Solve log<sub>${b}</sub> x<sup>2</sup> − log<sub>${b}</sub> ${a} = log<sub>${b}</sub> ${c}.`,...mk(`−${X} or ${X}`,[`${X} only`,`${X*X}`,`−${X} only`]),st:[`Combine the left side: log(x² ÷ ${a}) = log ${c}`,`Drop the logs: x² ÷ ${a} = ${c}`,`x² = ${a*c}`,`x = ±√${a*c} = ±${X}`,`x is SQUARED inside the log, so both ${X} and −${X} work`]}}},
+{c:4,t:'Degrees → radians',k:'Multiply by π/180',L:'A half-circle is 180° and also π radians. So to change degrees into radians, multiply by π/180 and then simplify the fraction.',
+g:()=>{const d=15*R(2,40)*P([1,-1]),q=gd(d,180);
+return{q:`Rewrite ${d}° in radians as a multiple of π.`,...mk(pi(d,180),[pi(d,90),pi(d,360),pi(-d,180),pi(d,120)]),
+st:[`Radians = degrees × π/180`,`${d} × π/180 = ${d}π/180`,`Divide top and bottom by ${q}`,`= ${pi(d,180)}`]}}},
+{c:4,t:'Angle of elevation',k:'Right-triangle word problem',L:'Tangent = opposite ÷ adjacent. The shadow on the ground is the adjacent side and the building height is the opposite side. So height = distance × tan(angle). Make sure your calculator is in DEGREE mode!',
+g:()=>{const A=P([25,30,35,40,50,55,60,65,70]),D=R(10,40)*10,r=A*Math.PI/180,h=Math.round(D*Math.tan(r)),f=v=>v+' ft';
+return{q:`The angle of elevation from the tip of a shadow to the top of a building is ${A}°, and the shadow is ${D} feet long. Find the building’s height to the nearest foot.`,...mk(f(h),[f(Math.round(D*Math.sin(r))),f(Math.round(D*Math.cos(r))),f(Math.round(D/Math.tan(r))),f(Math.round(D*Math.tan(A)))]),
+st:[`Draw it: shadow = ${D} (next to the angle), height = ? (across from it).`,`tan ${A}° = height ÷ ${D}`,`height = ${D} × tan ${A}°`,`tan ${A}° ≈ ${Math.tan(r).toFixed(4)}`,`height ≈ ${f(h)}`]}}},
+{c:4,t:'Sine graph: find b',k:'📈 Read the graph',L:'A sine wave repeats like ocean waves. The length of one full wave is the period. In y = a·sin(bx), b = 2π ÷ period.',
+g:()=>{const p=P([2,4,6,8]),a=R(1,3),m=p/2,B=m==1?'π':'π/'+m;
+return{q:`The graph shows y = ${a==1?'':a}sin(bx). One full wave repeats every ${p} units. Find b.`,gr:gr(fp(x=>a*Math.sin(2*Math.PI*x/p),0,p*1.25,.05),[-1,p*1.25+1,-4,4],1,300,190),...mk('b = '+B,['b = '+p,'b = 2π','b = π/'+p,'b = '+m]),
+st:[`Period = ${p} (where the wave starts repeating).`,`Formula: b = 2π ÷ period`,`b = 2π ÷ ${p}`,`b = ${B}`]}}},
+{c:4,t:'Trig from a point',k:'sin, cos, tan of an angle',L:'A point (x, y) on the end of an angle makes a triangle. First find r = √(x² + y²). Then sin = y/r, cos = x/r, tan = y/x. Keep the + and − signs!',
+g:()=>{const[a,b,c]=P(TR),x=P([-1,1])*a,y=P([-1,1])*b,F=P(['sin','cos','tan']),
+D={sin:[fr(y,c),[fr(x,c),fr(y,x),fr(c,y),fr(-y,c)],'y/r'],cos:[fr(x,c),[fr(y,c),fr(x,y),fr(c,x),fr(-x,c)],'x/r'],tan:[fr(y,x),[fr(x,y),fr(y,c),fr(-y,x),fr(x,c)],'y/x']}[F];
+return{q:`The point (${x}, ${y}) is on the terminal side of angle θ in standard position. Find ${F} θ.`,...mk(D[0],D[1]),
+st:[`r = √(x² + y²) = √(${x*x} + ${y*y})`,`r = √${c*c} = ${c}`,`${F} θ = ${D[2]}`,`${F} θ = ${D[0]}`]}}},
+{c:4,t:'Degrees-minutes-seconds',k:'To decimal degrees',g:()=>{const d=R(20,80),m=R(5,55),s=R(5,55),v=d+m/60+s/3600,f=x=>x.toFixed(3)+'°';
+return{q:`Write ${d}°${m}′${s}″ in decimal degree form to the nearest thousandth.`,...mk(f(v),[f(d+m/100+s/10000),f(d+m/60+s/60),f(d+m/60),f(v+.003)]),st:[`1° = 60′ and 1′ = 60″`,`Minutes: ${m} ÷ 60 = ${(m/60).toFixed(4)}`,`Seconds: ${s} ÷ 3600 = ${(s/3600).toFixed(4)}`,`${d} + ${(m/60).toFixed(4)} + ${(s/3600).toFixed(4)}`,`≈ ${f(v)}`]}}},
+{c:4,t:'Angular speed',k:'Revolutions → radians',g:()=>{const n=R(5,40),f=x=>pi(x,1)+' rad/min';
+return{q:`Tires rotate ${n} revolutions per minute. Find the angular speed in radians per minute.`,...mk(f(2*n),[f(n),f(4*n),pi(n,2)+' rad/min',f(2*n+2)]),st:[`1 revolution = 2π radians`,`${n} revolutions = ${n} × 2π`,`= ${2*n}π radians`,`Angular speed = ${2*n}π rad/min`]}}},
+{c:4,t:'Linear speed',k:'v = r × ω',g:()=>{const r=R(4,12),n=R(2,5),v=2*Math.PI*r*n/100,f=x=>x.toFixed(3)+' m/s',C=(2*Math.PI*r).toFixed(2);
+return{q:`A roller with radius ${r} cm turns ${n} times per second. What is the linear speed of the belt?`,...mk(f(v),[f(v*100),f(v/2),f(r*n/100),f(v/Math.PI)]),st:[`Distance per turn = circumference = 2πr = 2π(${r}) = ${C} cm`,`Turns per second = ${n}`,`Speed = ${C} × ${n} = ${(2*Math.PI*r*n).toFixed(2)} cm/s`,`Divide by 100 to get meters: ${f(v)}`]}}},
+{c:4,t:'Arc length of a sector',k:'s = rθ',g:()=>{const th=P([20,30,40,45,60,72,80,120]),D=P([10,20,25,30,40]),f=(a,b)=>pi(a,b)+' in';
+return{q:`A logo is part of a circle with a central angle of ${th}° and a diameter of ${D} inches. Find the arc length.`,...mk(f(th*D,360),[f(th*D,720),f(th*D,180),f(th*D,90),f(D*360,th)]),st:[`Fraction of the circle = ${th}/360`,`Circumference = πd = ${D}π`,`Arc = (${th}/360) × ${D}π`,`= ${th*D}π/360`,`= ${f(th*D,360)}`]}}},
+{c:4,t:'Coterminal angles',k:'Add / subtract 360°',g:()=>{const a=P([30,45,60,75,120]),t=-(360+a),f=(x,y)=>`${sn(x)}° and ${sn(y)}°`;
+return{q:`Identify all coterminal angles between −360° and 360° for ${t}°.`,...mk(f(-a,360-a),[f(a,360-a),f(-a,360+a),f(a,-(360-a)),f(-a,a)]),st:[`Coterminal angles differ by 360°`,`${t} + 360 = ${-a}`,`${t} + 720 = ${360-a}`,`Adding 1080 gives ${720-a}, which is too big`,`Answer: ${f(-a,360-a)}`]}}},
+{c:4,t:'Period & asymptotes',k:'sin, tan graphs',g:()=>{const b=R(2,5),k=P([2,3,4]);
+if(P([0,1]))return{q:`State the period of y = sin(${b}x).`,...mk(pi(2,b),[pi(1,b),pi(b,2),''+2*b,pi(2*b,1)]),st:[`For sine, period = 2π ÷ b`,`b = ${b}`,`2π ÷ ${b} = ${pi(2,b)}`]};
+return{q:`Which is a vertical asymptote of y = tan(x/${k})?`,...mk('x = '+pi(k,2),['x = '+pi(k,1),'x = '+pi(1,2),'x = '+pi(1,k),'x = '+pi(2*k,1)]),st:[`tan has walls where its inside equals π/2`,`Set x/${k} = π/2`,`Multiply by ${k}: x = ${k}π/2`,`x = ${pi(k,2)}`]}}},
+{c:4,t:'Inverse trig values',k:'sin⁻¹, cos⁻¹',g:()=>{const F=P(['sin','cos']),v=P([['1/2',30,60],['√2/2',45,45],['√3/2',60,30]]),dn=P([0,0,0,1]),an=dn?'does not exist':(F=='sin'?v[1]:v[2])+'°',val=dn?'2':v[0];
+return{q:`Find ${F}<sup>−1</sup>(${val}), if it exists.`,...mk(an,['30°','45°','60°','does not exist']),st:dn?[`${F} only outputs numbers from −1 to 1`,`${val} is bigger than 1`,`So ${F}<sup>−1</sup>(${val}) does not exist`]:[`Ask: which angle has ${F} = ${val}?`,`Use the special-angle table (30°, 45°, 60°)`,`${F} ${an} = ${val}`]}}},
+{c:4,t:'Angle from a cosine value',k:'Pick the right quadrant',g:()=>{const q=P([5,7,9,11]),p=R(2,q-2),A=Math.acos(p/q)*180/Math.PI,f=x=>x.toFixed(2)+'°';
+return{q:`An angle θ is in Quadrant III and cos θ = −${p}/${q}. Find θ (0° to 360°) in standard position.`,...mk(f(180+A),[f(A),f(-A),f(180-A),f(360-A)]),st:[`Reference angle: cos⁻¹(${p}/${q}) ≈ ${f(A)}`,`Quadrant III → angle = 180° + reference`,`180 + ${A.toFixed(2)} = ${f(180+A)}`]}}},
+{c:4,t:'Angle of depression',k:'Balloon problem',g:()=>{const h=R(10,40)*10,A=P([10,15,20,25,30,35]),r=A*Math.PI/180,v=h/Math.tan(r),f=x=>Math.round(x)+' ft';
+return{q:`From a hot-air balloon ${h} ft up, you look down at a car with an angle of depression of ${A}°. How far is the car horizontally from the point below the balloon?`,...mk(f(v),[f(h*Math.tan(r)),f(h*Math.sin(r)),f(h/Math.sin(r)),f(h*Math.cos(r))]),st:[`Draw it: the angle of depression equals the angle at the car (alternate angles)`,`Height ${h} is OPPOSITE that angle, distance d is ADJACENT`,`tan ${A}° = ${h} ÷ d`,`d = ${h} ÷ tan ${A}°`,`d ≈ ${f(v)}`]}}},
+{c:5,t:'Given one ratio, find another',k:'SOH-CAH-TOA',L:'SOH-CAH-TOA: sin = opposite/hypotenuse, cos = adjacent/hypotenuse, tan = opposite/adjacent. When one side is missing, find it with a² + b² = c².',
+g:()=>{let[a,b,c]=P(TR);if(P([0,1]))[a,b]=[b,a];const F=P(['tan','cos']),D=F=='tan'?[fr(a,b),[fr(b,a),fr(a,c),fr(b,c),fr(c,b)],`opp/adj = ${a}/${b}`]:[fr(b,c),[fr(a,c),fr(c,b),fr(a,b),fr(b,a)],`adj/hyp = ${b}/${c}`];
+return{q:`If sin x = ${a}/${c} and 0° &lt; x &lt; 90°, find ${F} x.`,...mk(D[0],D[1]),
+st:[`sin x = opposite/hypotenuse = ${a}/${c}`,`Missing side: adjacent² = ${c}² − ${a}² = ${c*c-a*a}`,`adjacent = ${b}`,`${F} x = ${D[2]}`,`${F} x = ${D[0]}`]}}},
+{c:5,t:'Simplify identities',k:'Rewrite with sin & cos',L:'Identities are rewrite-tricks: tan = sin/cos, cot = cos/sin, sec = 1/cos, csc = 1/sin, and sin²x + cos²x = 1. Turn everything into sin and cos, combine the fractions, then simplify.',
+g:()=>{const I=[['cos x + sin x tan x','sec x',['tan x = sin x / cos x','cos x + sin x · (sin x / cos x) = cos x + sin²x / cos x','Common bottom: (cos²x + sin²x) / cos x','cos²x + sin²x = 1, so it becomes 1 / cos x']],
+['sin x + cos x cot x','csc x',['cot x = cos x / sin x','sin x + cos²x / sin x','Common bottom: (sin²x + cos²x) / sin x','sin²x + cos²x = 1, so it becomes 1 / sin x']],
+['sec x − sin x tan x','cos x',['sec x = 1/cos x and tan x = sin x / cos x','1/cos x − sin²x / cos x','Same bottom: (1 − sin²x) / cos x','1 − sin²x = cos²x, so cos²x / cos x']],
+['csc x − cos x cot x','sin x',['csc x = 1/sin x and cot x = cos x / sin x','1/sin x − cos²x / sin x','Same bottom: (1 − cos²x) / sin x','1 − cos²x = sin²x, so sin²x / sin x']],
+['csc x · sin x + cot²x','csc²x',['csc x · sin x = 1 (they cancel)','cot²x = cos²x / sin²x','1 + cot²x = csc²x (a Pythagorean identity)'],['sec x','2tan x','sin x']],
+['tan x + cos x / (1 + sin x)','sec x',['tan x = sin x / cos x','sin x / cos x + cos x / (1 + sin x)','Common bottom: cos x (1 + sin x)','Top: sin x + sin²x + cos²x = sin x + 1','(1 + sin x) / [cos x (1 + sin x)] = 1 / cos x'],['cos x','cot²x','2sec²x']],
+['csc x ÷ (cot x + tan x)','cos x',['cot x + tan x = cos x/sin x + sin x/cos x','Common bottom: (cos²x + sin²x)/(sin x cos x) = 1/(sin x cos x)','csc x ÷ that = (1/sin x) × (sin x cos x)','= cos x'],['sec x','tan x','sin²x']],
+['1/(sin y − 1) − 1/(sin y + 1)','−2sec²y',['Common bottom: (sin y − 1)(sin y + 1) = sin²y − 1 = −cos²y','Top: (sin y + 1) − (sin y − 1) = 2','2 / (−cos²y) = −2 / cos²y','= −2sec²y'],['2tan y','csc²y','−2cos y']]],t=P(I),
+ans=t[3]||['sec x','csc x','sin x','cos x','tan x','cot x'].filter(v=>v!=t[1]);
+return{q:`Simplify: ${t[0].replace(/(sin|cos)²?x/g,m=>m)}`,...mk(t[1],sh(ans)),st:[...t[2],`= ${t[1]}`]}}},
+{c:5,t:'Solve a trig equation',k:'Unit circle angles',L:'Solve like a normal equation first, until sin x or cos x is alone (don’t forget ±√ when it is squared). Then ask the unit circle: which angle gives that number?',
+g:()=>{const E=[['2 sin<sup>2</sup>x − 1 = 0','sin<sup>2</sup>x = 1/2','sin x = ±√2/2',45],['4 sin<sup>2</sup>x − 3 = 0','sin<sup>2</sup>x = 3/4','sin x = ±√3/2',60],['4 sin<sup>2</sup>x − 1 = 0','sin<sup>2</sup>x = 1/4','sin x = ±1/2',30],['2 cos<sup>2</sup>x − 1 = 0','cos<sup>2</sup>x = 1/2','cos x = ±√2/2',45],['4 cos<sup>2</sup>x − 1 = 0','cos<sup>2</sup>x = 1/4','cos x = ±1/2',60],['4 cos<sup>2</sup>x − 3 = 0','cos<sup>2</sup>x = 3/4','cos x = ±√3/2',30]],e=P(E);
+return{q:`Solve ${e[0]}. Which acute (first-quadrant) angle works?`,...mk(e[3]+'°',[30,45,60,90].map(v=>v+'°')),st:[e[0],`Move the number and divide: ${e[1]}`,`Square root both sides (±): ${e[2]}`,`Which acute angle on the unit circle gives that value? ${e[3]}°`,`x = ${e[3]}° (the other quadrants give more solutions)`]}}},
+{c:5,t:'tan from sin and cos',k:'tan = sin ÷ cos',g:()=>{let[a,b,c]=P(TR);if(P([0,1]))[a,b]=[b,a];
+return{q:`If sin X = ${a}/${c} and cos X = ${b}/${c}, what is tan X?`,...mk(fr(a,b),[fr(b,a),fr(a,c),fr(b,c),fr(c,a)]),st:[`tan X = sin X ÷ cos X`,`= (${a}/${c}) ÷ (${b}/${c})`,`Dividing by a fraction = multiply by its flip: (${a}/${c}) × (${c}/${b})`,`The ${c}s cancel: ${a}/${b}`]}}},
+{c:5,t:'Find sin and cos from tan',k:'Use the quadrant',g:()=>{let[a,b,c]=P(TR);if(P([0,1]))[a,b]=[b,a];const F=(s,co)=>`sin x = ${fr(s*a,c)}, cos x = ${fr(co*b,c)}`;
+return{q:`If tan x = ${a}/${b} and sec x &lt; 0, find sin x and cos x.`,...mk(F(-1,-1),[F(1,1),F(-1,1),F(1,-1)]),st:[`sec x < 0 means cos x < 0, and tan x > 0 means sin and cos have the SAME sign`,`So both are negative → Quadrant III`,`Hypotenuse = √(${a}² + ${b}²) = ${c}`,`sin x = −${a}/${c} (opposite ÷ hypotenuse)`,`cos x = −${b}/${c} (adjacent ÷ hypotenuse)`]}}},
+{c:5,t:'Trig quadratics',k:'Factor like a quadratic',g:()=>{const E=[['2 sin<sup>2</sup>x − 5 sin x + 2 = 0','(2 sin x − 1)(sin x − 2) = 0','sin x = 1/2 (sin x = 2 is impossible)',30],['2 cos<sup>2</sup>x − 5 cos x + 2 = 0','(2 cos x − 1)(cos x − 2) = 0','cos x = 1/2 (cos x = 2 is impossible)',60],['2 sin<sup>2</sup>x − 7 sin x + 3 = 0','(2 sin x − 1)(sin x − 3) = 0','sin x = 1/2 (sin x = 3 is impossible)',30],['2 cos<sup>2</sup>x − 7 cos x + 3 = 0','(2 cos x − 1)(cos x − 3) = 0','cos x = 1/2 (cos x = 3 is impossible)',60]],e=P(E);
+return{q:`Solve ${e[0]}. Which acute angle works?`,...mk(e[3]+'°',['30°','45°','60°','90°']),st:[e[0],`Treat sin x (or cos x) like a plain letter and factor: ${e[1]}`,`Set each factor to 0 → ${e[2]}`,`Unit circle: acute angle = ${e[3]}°`]}}},
+{c:5,t:'Trig equations (isolate)',k:'Collect like terms',g:()=>{const E=[['cos x = 3 cos x − 2','2 = 2 cos x','cos x = 1',0],['sin x = 3 sin x − 1','1 = 2 sin x','sin x = 1/2',30],['2 sin x = 5 sin x − 3','3 = 3 sin x','sin x = 1',90],['cos x = 3 cos x − 1','1 = 2 cos x','cos x = 1/2',60]],e=P(E);
+return{q:`Solve ${e[0]}. Which angle from 0° to 90° works?`,...mk(e[3]+'°',[0,30,60,90].map(v=>v+'°')),st:[e[0],`Collect the sin / cos terms together: ${e[1]}`,`Divide to get ${e[2]}`,`Angle = ${e[3]}°`]}}}
+];
+const LM={
+'Is it a function?':[['Rule','1 input x → exactly 1 output y'],['Test','Draw vertical lines through the graph'],['Touches ONCE','✅ function'],['Touches TWICE','❌ NOT a function'],['Examples','circle ❌ · sideways parabola ❌ · parabola ✅ · V-shape ✅']],
+'Piecewise functions':[['Step 1','Look at your x-value'],['Step 2','Find the rule whose “if” fits x'],['Step 3','Plug x into ONLY that rule'],['Step 4','Simplify, e.g. |−5| = 5']],
+'Zeros of a quadratic':[['Zero means','f(x) = 0'],['Step 1','2 numbers: multiply → c, add → b'],['Step 2','x² + bx + c = (x + p)(x + q)'],['Step 3','x + p = 0  or  x + q = 0'],['Step 4','x = −p  or  x = −q']],
+'Graph of |x − h| + k':[['Parent','y = |x| → V with tip (0, 0)'],['Form','y = |x − h| + k'],['Tip','vertex = (h, k)'],['Inside','x − 3 → RIGHT 3 · x + 3 → LEFT 3'],['Outside','+k up · −k down']],
+'Composition f(g(x))':[['Meaning','(f∘g)(x) = f( g(x) )'],['Step 1','Write g(x) in a box'],['Step 2','Put the box in every x of f'],['Step 3','Distribute and simplify']],
+'Inverse of a√x + b':[['Step 1','y = f(x)'],['Step 2','Swap x and y'],['Step 3','Solve for y (undo in reverse)'],['Step 4','y = f⁻¹(x)']],
+'Evaluate a quadratic':[['Step 1','Put the number in every x, inside ( )'],['Step 2','Square FIRST'],['Step 3','Multiply'],['Step 4','Add / subtract']],
+'Shifting √x':[['Parent','f(x) = √x'],['Right h','√(x − h)'],['Left h','√(x + h)'],['Up / Down','+k / −k outside']],
+'Greatest integer shifts':[['Form','[[x + p]] + s'],['Inside +p','LEFT p'],['Inside −p','RIGHT p'],['Outside','+s up · −s down']],
+'One-sided limits':[['x → c⁺','from the RIGHT → rule with x ≥ c'],['x → c⁻','from the LEFT → rule with x < c'],['Step','Plug c into that rule']],
+'Types of discontinuity':[['Jump','two pieces, different heights'],['Hole','factor cancels: (x² − 9)/(x − 3)'],['Infinite','bottom = 0, top ≠ 0 → wall'],['Polynomial','no breaks']],
+'Limits at infinity':[['Same powers','lim = a ÷ d'],['Top smaller','lim = 0'],['Top bigger','lim = ±∞']],
+'Average rate of change':[['Formula','(h(t₂) − h(t₁)) ÷ (t₂ − t₁)'],['Step 1','Find h at both times'],['Step 2','Subtract'],['Step 3','Divide']],
+'Inverse word problem':[['Step 1','s = rate·x + fixed'],['Step 2','Subtract the fixed part'],['Step 3','Divide by the rate'],['Step 4','x = (s − fixed) ÷ rate']],
+'End behavior':[['Look at','only the leading term a·xⁿ'],['Even, a > 0','↖ ↗'],['Even, a < 0','↙ ↘'],['Odd, a > 0','↙ ↗'],['Odd, a < 0','↖ ↘']],
+'Remainder (synthetic division)':[['Setup','divide by (x − k) → use k'],['Step 1','Write the coefficients in a row'],['Step 2','Bring the 1st number down'],['Step 3','× k, add ↓, repeat'],['Last number','= remainder = p(k)']],
+'Horizontal asymptote':[['Top power < bottom','y = 0'],['Powers EQUAL','y = a ÷ d'],['Top power > bottom','none']],
+'Exponential graphs':[['Form','y = bˣ + k'],['b > 1','grows: rises to the right ↗'],['0 < b < 1','decays: falls to the right ↘'],['k','floor line (asymptote) y = k']],
+'Continuous compound interest':[['Formula','A = P·e^(rt)'],['r','decimal: 4.2% = 0.042'],['Step 1','rt = r × t'],['Step 2','e^(rt)'],['Step 3','× P']],
+'Exponent form → log form':[['Rule','bᵖ = m ⟺ log_b m = p'],['Base','stays the base'],['Exponent','becomes the answer'],['Example','2³ = 8 ⟺ log₂ 8 = 3']],
+'Solve a^(x−k) = m':[['Step 1','ln of both sides'],['Step 2','(x − k)·ln a = ln m'],['Step 3','x − k = ln m ÷ ln a'],['Step 4','add k']],
+'Doubling time':[['Set','A = 2P'],['Plug','2P = P·e^(rt)'],['Cancel P','2 = e^(rt)'],['ln','ln 2 = rt'],['Solve','t = ln 2 ÷ r']],
+'Condense logs':[['Power','n·ln x = ln xⁿ'],['Plus','ln A + ln B = ln(AB)'],['Minus','ln A − ln B = ln(A/B)'],['Order','powers first → then combine']],
+'Degrees → radians':[['Fact','180° = π radians'],['Rule','rad = deg × π/180'],['Then','simplify the fraction'],['Example','90° → 90π/180 = π/2']],
+'Angle of elevation':[['Rule','tan θ = opp ÷ adj'],['Draw','shadow = adj · height = opp'],['Solve','height = distance × tan θ'],['Calculator','DEGREE mode!']],
+'Sine graph: find b':[['Form','y = a·sin(bx)'],['a','amplitude = wave height'],['Period','length of one full wave'],['b','b = 2π ÷ period']],
+'Trig from a point':[['Step 1','r = √(x² + y²)'],['sin θ','y ÷ r'],['cos θ','x ÷ r'],['tan θ','y ÷ x'],['Signs','follow the quadrant']],
+'Given one ratio, find another':[['SOH','sin = opp / hyp'],['CAH','cos = adj / hyp'],['TOA','tan = opp / adj'],['Missing side','a² + b² = c²']],
+'Simplify identities':[['Know','tan = sin/cos · cot = cos/sin'],['Know','sec = 1/cos · csc = 1/sin'],['Know','sin²x + cos²x = 1'],['Plan','all in sin & cos → common bottom → simplify']],
+'Solve a trig equation':[['Step 1','Get sin²x or cos²x alone'],['Step 2','√ both sides → ±'],['Step 3','Unit circle: which angle?'],['Special','30° → ½ · 45° → √2/2 · 60° → √3/2']]};
+Object.assign(LM,{
+'Zeros & turning points':[['Degree n','biggest power'],['Real zeros','at most n'],['Turning points','at most n − 1']],
+"Descartes' Rule of Signs":[['Step 1','list the + / − signs of the coefficients'],['Step 2','count sign changes = p'],['Step 3','positive zeros = p, p−2, p−4, … (down to 0 or 1)']],
+'Possible rational zeros':[['Rule','possible zero = p / q'],['p','factors of the LAST number'],['q','factors of the FIRST number'],['Odd one out','p not a factor, or q not a factor']],
+'Build a polynomial from zeros':[['Zero r','factor (x − r)'],['Complex pair','(x − bi)(x + bi) = x² + b²'],['Then','multiply all the factors']],
+'Positive intervals':[['Step 1','find the zeros'],['Step 2','cut the number line'],['Step 3','test a point in each part'],['Step 4','keep the + parts']],
+'Rational equations':[['Step 1','isolate the fraction'],['Step 2','multiply by the bottom'],['Step 3','solve for x'],['Step 4','check bottom ≠ 0']],
+'Exponential growth (yearly %)':[['Formula','A = P(1 + r)ᵗ'],['r','decimal: 7% = 0.07'],['Order','(1 + r)ᵗ first, × P last']],
+'Evaluate a logarithm':[['Ask','b to WHAT power = the number?'],['Fraction','1/bᵖ = b⁻ᵖ → answer −p'],['Example','log₉(1/81) = −2']],
+'Change of base':[['Rule','log_b N = ln N ÷ ln b'],['Calculator','only has LOG and LN'],['Careful','top = N, bottom = b']],
+'Solve e^(cx) = m':[['Step 1','ln both sides'],['Step 2','ln(eᵘ) = u'],['Step 3','x = ln m ÷ c']],
+'Log equations with ln':[['Step 1','ln A + ln B = ln(AB)'],['Step 2','drop the ln, solve'],['Step 3','CHECK: ln of a negative ❌']],
+'Compare exponential graphs':[['a·eˣ⁻ʰ','a = vertical stretch'],['x − h','shift RIGHT h'],['x + h','shift LEFT h']],
+'How much to invest?':[['Formula','A = P(1 + r)ᵗ'],['Solve','P = A ÷ (1 + r)ᵗ']],
+'Solve with logs on both sides':[['Step 1','combine logs: − means ÷'],['Step 2','drop the logs'],['Step 3','x² → ± root'],['Check','x² inside a log: both signs work']],
+'Degrees-minutes-seconds':[['Rule','1° = 60′ · 1′ = 60″'],['Minutes','÷ 60'],['Seconds','÷ 3600'],['Add','degrees + both parts']],
+'Angular speed':[['1 rev','2π radians'],['Rule','ω = revolutions × 2π']],
+'Linear speed':[['One turn','2πr'],['Speed','2πr × turns per time'],['Units','cm → m: ÷ 100']],
+'Arc length of a sector':[['Fraction','θ ÷ 360'],['Circle','C = πd'],['Arc','(θ/360) × πd']],
+'Coterminal angles':[['Rule','θ ± 360n'],['Step','add / subtract 360 until in range']],
+'Period & asymptotes':[['sin, cos','period 2π ÷ b'],['tan','period π ÷ b'],['tan wall','inside = π/2']],
+'Inverse trig values':[['Idea','sin⁻¹ asks: which angle?'],['Range','inputs must be −1 to 1'],['Table','30° · 45° · 60°']],
+'Angle from a cosine value':[['Step 1','reference = cos⁻¹(|value|)'],['QII','180° − ref'],['QIII','180° + ref']],
+'Angle of depression':[['Look down','angle from horizontal'],['Equals','angle at the ground'],['d','= height ÷ tan θ']],
+'tan from sin and cos':[['Rule','tan = sin ÷ cos'],['Fractions','divide = multiply by the flip']],
+'Find sin and cos from tan':[['Step 1','signs → quadrant'],['Step 2','find the missing side'],['Step 3','attach the signs']],
+'Trig quadratics':[['Idea','sin x acts like a letter u'],['Step','factor, set each = 0'],['Reject','sin or cos = number > 1']],
+'Trig equations (isolate)':[['Step 1','collect sin/cos terms'],['Step 2','divide'],['Step 3','unit circle']]});
+T.forEach(t=>t.M=LM[t.t]||[]);
+const CH=[['Functions','📐','#7c5cff'],['Polynomials','🧮','#ff5fa2'],['Exp & Logs','🚀','#00b39c'],['Angles & Trig','🌀','#f59a0c'],['Identities','🔺','#2d8cff']],
+IL=['<path d="M6 8Q28 78 50 8"/><path d="M54 52L68 20L82 52"/>','<path d="M4 50C24 -14 44 90 86 6"/>','<path d="M4 54C40 54 62 46 84 6"/><path d="M4 8C4 40 30 52 86 52" opacity=".5"/>','<path d="M4 30Q17 -2 30 30T56 30T82 30"/>','<path d="M8 52H80L8 12Z"/><path d="M28 52a20 20 0 0 0-3-11"/>'],
+ill=i=>`<svg viewBox="0 0 90 60" fill=none stroke=#fff stroke-width=4 stroke-linecap=round stroke-linejoin=round>${IL[i]}</svg>`;
+let S={ch:1,ti:null,tab:0,ex:null,qz:null,sh:0,pk:null,done:{},xp:0,streak:0,fs:null,rd:null,hint:0};
+const app=$('#app'),L='ABCD',col=()=>CH[T[S.ti].c-1][2];
+function draw(){S.fs!=null?sheet():S.ti===null?home():view()}
+function home(){const n=Object.keys(S.done).length,hs=`<svg class=hi viewBox="0 0 120 120"><circle cx=60 cy=60 r=44 fill="#ffffff22" stroke="#fff" stroke-width=3 /><path d="M16 60H104M60 16V104" stroke="#fff8" stroke-width=1.5 /><g class=spin><line x1=60 y1=60 x2=104 y2=60 stroke="#ffe27a" stroke-width=4 stroke-linecap=round /><circle cx=104 cy=60 r=6 fill="#ffe27a" /><circle cx=60 cy=60 r=14 fill=none stroke="#ffe27a" stroke-width=2 /></g><path d="M8 100Q22 82 36 100T64 100T92 100T120 100" fill=none stroke="#fff" stroke-width=3 /></svg>`;
+app.innerHTML=`<div class=hero><div><h1>⚡ TrigLab</h1><p>Your Trig / Precalc Semester 1 final-exam gym. Learn the idea, watch it solved step by step, then beat a fresh quiz with brand-new numbers every time.</p><div class=row><button class=btn onclick="S.fs=0;draw()">📚 Formula sheets</button><button class="btn alt" onclick="rand()">🎲 Surprise quiz</button></div></div>${hs}</div>
+<div class=stats><div class=stat><i>🏆</i><span><b>${n}/${T.length}</b><small>topics mastered</small></span></div><div class=stat><i>⭐</i><span><b>${S.xp}</b><small>XP earned</small></span></div><div class=stat><i>🔥</i><span><b>${S.streak}</b><small>answer streak</small></span></div></div>
+<div class=chs>${CH.map((c,i)=>{const ts=T.filter(t=>t.c==i+1),dn=ts.filter(t=>S.done[T.indexOf(t)]).length;return`<button class="cc ${S.ch==i+1?'on':''}" style="--c:${c[2]}" onclick="S.ch=${i+1};draw()">${ill(i)}<b>Ch ${i+1} · ${c[0]}</b><small>${dn}/${ts.length} done</small><div class=pb><i style="width:${dn/ts.length*100}%"></i></div></button>`}).join('')}</div>
+<h2 style="margin:4px 0 12px">${CH[S.ch-1][1]} Chapter ${S.ch}: ${CH[S.ch-1][0]}</h2>
+<div class=grid style="--c:${CH[S.ch-1][2]}">${T.map((t,i)=>t.c==S.ch?`<button class="card ${S.done[i]?'done':''}" style="animation-delay:${i%14*.04}s" onclick="openT(${i})"><span class=bd>${S.done[i]?'✅':CH[t.c-1][1]}</span><span><b>${t.t}</b><small>${t.k}</small></span></button>`:'').join('')}</div>`}
+const TP={},tp=(a,t)=>a.split('~').forEach(x=>TP[x]=t),TIG=['[Y=] type the function, then [GRAPH]','[2nd][GRAPH] (TABLE) shows values','[2nd][TRACE] (CALC) has value, zero and intersect'];
+tp('Is it a function?~Graph of |x − h| + k~Exponential graphs~Sine graph: find b',['[Y=] type the function in Y1 (abs( is under [MATH] ▶ NUM 1)','[ZOOM] 6 (ZStandard) then [GRAPH] to compare with the choices','[TRACE] then ◀ ▶ walks along the curve and shows points']);
+tp('Piecewise functions~One-sided limits',['Y1 = (X<1)(−3abs(X+5)) + (X≥1)(−9). Get < and ≥ from [2nd][MATH] (TEST)','[2nd][GRAPH] (TABLE): type the x-value to read f(x)','Limits: [2nd][WINDOW] (TBLSET) → Indpnt: Ask, then try x = 0.999 and x = 1.001']);
+tp('Evaluate a quadratic~Average rate of change',['Store a number: type it, [STO▸], [X,T,θ,n], [ENTER]','Then type the expression using X and press [ENTER]','Or [2nd][TRACE] (CALC) 1:value, then type x']);
+tp('Zeros of a quadratic~Possible rational zeros~Positive intervals~Zeros & turning points~'+"Descartes' Rule of Signs~Build a polynomial from zeros",['[Y=] type f(x) in Y1, then [GRAPH]','[2nd][TRACE] (CALC) → 2:zero','Move the cursor left of the x-intercept [ENTER], right of it [ENTER], then [ENTER] to guess','Repeat for every x-intercept']);
+tp('Composition f(g(x))~Inverse of a√x + b~Inverse word problem',['Y1 = f(x), Y2 = g(x). Make Y3 = Y1(Y2(X)); get Y1 from [VARS] ▶ Y-VARS 1:Function','Check an inverse: [2nd][PRGM] (DRAW) 8:DrawInv, then [VARS] Y-VARS Y1: the graph flips over y = x','[2nd][GRAPH] compare your answer’s table with Y3']);
+tp('End behavior~Horizontal asymptote~Limits at infinity',['[2nd][WINDOW] (TBLSET): TblStart = 1000, ΔTbl = 1000','[2nd][GRAPH] (TABLE): watch what y does for huge x (use −1000 for the left side)','Or [WINDOW] Xmin −50, Xmax 50, then [GRAPH]']);
+tp('Remainder (synthetic division)~Rational equations',['Remainder = p(k): [Y=] type p(x) in Y1','[2nd][TRACE] (CALC) 1:value, X = k → the y-value is the remainder','Rational equation: Y1 = left side, Y2 = right side, then 5:intersect']);
+tp('Continuous compound interest~Exponential growth (yearly %)~How much to invest?~Doubling time',['e<sup>x</sup> is [2nd][LN]. Example: 6000 [×] [2nd][LN] ( .042 [×] 8 ) [ENTER]','Put ( ) around the whole exponent','Doubling: [LN] 2 ) [÷] .052 [ENTER]']);
+tp('Exponent form → log form~Evaluate a logarithm~Change of base',['[LOG] is base 10, [LN] is base e','Any base: [LOG] 63.2 ) [÷] [LOG] 5 ) [ENTER] = log₅ 63.2','Always close the ) after the number']);
+tp('Solve a^(x−k) = m~Solve e^(cx) = m~Log equations with ln~Solve with logs on both sides',['Graph: Y1 = left side, Y2 = right side','[2nd][TRACE] (CALC) 5:intersect → [ENTER] [ENTER] [ENTER]','Read the x-value and round as asked']);
+tp('Condense logs',['Test with numbers: pick x = 2, y = 3 and evaluate both sides with [LN]','Same value on both sides means your condensed form is right']);
+tp('Degrees → radians~Degrees-minutes-seconds~Coterminal angles',['[MODE]: choose Degree or Radian, then [ENTER]','Angle menu [2nd][APPS] (ANGLE): ° ′ ʳ and ▸DMS','Radians as a fraction of π: type angle ÷ π then [MATH] 1:▸Frac']);
+tp('Angle of elevation~Angle of depression~Trig from a point~Given one ratio, find another~Angle from a cosine value~Inverse trig values',['[MODE] → Degree FIRST!','[SIN] [COS] [TAN] take angles; [2nd][SIN] is sin⁻¹ (same for cos, tan)','Example: 220 [×] [TAN] 63 ) [ENTER]']);
+tp('Angular speed~Linear speed~Arc length of a sector',['π is [2nd][^]','Linear speed: 2 [2nd][^] 8 [×] 2 [÷] 100 [ENTER]','[MATH] 1:▸Frac turns decimals into fractions']);
+tp('Period & asymptotes~Compare exponential graphs',['Graph the original in Y1 and the new function in Y2','[ZOOM] 7 (ZTrig) is great for sine and tangent','[TRACE] to compare points']);
+tp('Simplify identities~tan from sin and cos~Find sin and cos from tan',['Graph the left side as Y1 and your answer as Y2','Change Y2’s line style: ◀ on Y2, then [ENTER]','If one graph traces perfectly over the other, they are equal ✅']);
+tp('Solve a trig equation~Trig quadratics~Trig equations (isolate)',['[MODE] Degree. Y1 = left side, Y2 = right side (type sin(X)² for sin²x)','[WINDOW] Xmin 0, Xmax 360','[2nd][TRACE] 5:intersect gives each solution']);
+tp('Shifting √x~Greatest integer shifts',['√ is [2nd][x²]; int( is [MATH] ▶ NUM 5','Y1 = √(X), Y2 = √(X−3)+1 → [GRAPH] to see the shift','[TRACE] reads the new starting point']);
+tp('Types of discontinuity',['[Y=] type it, [GRAPH]: look for holes and walls','[2nd][GRAPH] (TABLE) shows ERROR at a hole or wall','[ZOOM] 4 (ZDecimal) shows holes clearly']);
+const TK={'Is it a function?':'🥤 A vending machine: one button → one snack.','Piecewise functions':'🚦 Different traffic rules for different roads.','Zeros of a quadratic':'🎯 Where the graph touches the floor.','Graph of |x − h| + k':'✌️ A V-shaped slide you can move around.','Composition f(g(x))':'🧦 Socks first, THEN shoes.','Inverse of a√x + b':'🔄 Untying a shoe undoes the tying.','End behavior':'🙌 Where do the two arms of the graph point?','Horizontal asymptote':'🚧 A flat invisible line the graph hugs.','Continuous compound interest':'🌱 Money that grows every single second.','Exponent form → log form':'❓ A log just asks “what power?”','Doubling time':'✌️ How long until you have twice as much?','Condense logs':'🧩 Squish many logs into one.','Degrees → radians':'🍕 Same pizza slice, two measuring units.','Angle of elevation':'🏢 Look up at a tall building.','Trig from a point':'📍 A point makes a tiny triangle.','Simplify identities':'🧹 Clean up a messy expression.','Solve a trig equation':'🧭 Which angle on the circle fits?'};
+const FM=[[['Function test','vertical line hits graph at most once'],['Zero of f','f(x) = 0'],['Absolute value','y = |x − h| + k → vertex (h, k)'],['Transformations','y = a·f(b(x − h)) + k'],['a','|a|>1 stretch · |a|<1 shrink · a<0 flip over x-axis'],['b','|b|>1 horizontal shrink · b<0 flip over y-axis'],['Combine','(f ± g)(x) = f(x) ± g(x) · (fg)(x) = f(x)·g(x)'],['Composition','(f∘g)(x) = f(g(x))'],['Inverse','swap x ↔ y, solve for y'],['One-to-one','passes the horizontal line test'],['Average rate','(f(b) − f(a)) ÷ (b − a)'],['Limits','x→c⁻ uses the left rule · x→c⁺ uses the right rule'],['Limit at ∞','equal powers → ratio of front numbers'],['Breaks','jump · hole (cancels) · infinite (wall)'],['Greatest int','[[x]] = largest integer ≤ x']],
+[['End behavior','look at the leading term a·xⁿ'],['Counts','≤ n real zeros · ≤ n − 1 turning points'],['Remainder Thm','p(x) ÷ (x − k) has remainder p(k)'],['Factor Thm','p(k) = 0 ⇔ (x − k) is a factor'],['Rational zeros','p/q: p | last number, q | first number'],['Descartes','positive zeros = sign changes, minus 2s'],['Conjugates','zero a + bi ⇒ a − bi is a zero too'],['Horiz. asymptote','top < bottom: y = 0 · equal: ratio · top > bottom: none'],['Vert. asymptote','bottom = 0 (after canceling)'],['Zeros → f(x)','(x − r₁)(x − r₂)… · (x − bi)(x + bi) = x² + b²'],['Resistance','1/R = 1/R₁ + 1/R₂'],['Sign intervals','test a point between zeros']],
+[['Exponential','y = a·bˣ (b>1 growth, 0<b<1 decay)'],['Yearly growth','A = P(1 + r)ᵗ'],['Compound','A = P(1 + r/n)^(nt)'],['Continuous','A = P·e^(rt)'],['Doubling','t = ln 2 ÷ r'],['Log definition','bᵖ = m ⇔ log_b m = p'],['Product','log(MN) = log M + log N'],['Quotient','log(M/N) = log M − log N'],['Power','log(Mᵖ) = p·log M'],['Change of base','log_b N = ln N ÷ ln b'],['Special','log_b 1 = 0 · log_b b = 1 · ln eˣ = x'],['Solving','take ln of both sides · CHECK log answers']],
+[['Half-turn','180° = π rad'],['Convert','deg × π/180 → rad · rad × 180/π → deg'],['Arc length','s = rθ (θ in radians)'],['Sector area','A = ½r²θ'],['Angular speed','ω = θ/t = 2π × rev/time'],['Linear speed','v = rω'],['SOH CAH TOA','sin=opp/hyp · cos=adj/hyp · tan=opp/adj'],['Reciprocals','csc=1/sin · sec=1/cos · cot=1/tan'],['Point (x, y)','r = √(x²+y²) · sin=y/r · cos=x/r · tan=y/x'],['Coterminal','θ ± 360°n (or ± 2πn)'],['Special angles','30°: sin ½, cos √3/2 · 45°: √2/2 · 60°: sin √3/2, cos ½'],['Sine / cosine','y = a·sin(bx − c) + d: amplitude |a|, period 2π/b'],['Tangent','period π/b · walls where inside = π/2 + πn'],['Shift / midline','shift c/b · midline y = d'],['Elev. / depress.','measured from the horizontal'],['Inverse trig','inputs for sin⁻¹, cos⁻¹: −1 to 1']],
+[['Reciprocal','csc=1/sin · sec=1/cos · cot=1/tan'],['Quotient','tan = sin/cos · cot = cos/sin'],['Pythagorean','sin²x + cos²x = 1'],['','1 + tan²x = sec²x'],['','1 + cot²x = csc²x'],['Even / odd','cos(−x)=cos x · sin(−x)=−sin x · tan(−x)=−tan x'],['Simplify plan','sin & cos → common bottom → simplify'],['Solve plan','get sin/cos alone → unit circle → all quadrants'],['Trig quadratic','factor like (2 sin x − 1)(sin x − 2) = 0'],['Check','sin & cos never exceed 1']]];
+function burst(){if(typeof document.createElement!='function')return;for(let i=0;i<22;i++){const e=document.createElement('span');e.className='cf';e.textContent=P(['🎉','✨','⭐','💜','🔥']);e.style.setProperty('--dx',R(-180,180)+'px');e.style.setProperty('--dy',R(-260,-60)+'px');document.body.appendChild(e);setTimeout(()=>e.remove(),1200)}}
+function rand(){openT(R(0,T.length-1));go(3)}
+function openT(i){S.ti=i;S.fs=null;S.tab=0;S.ex=T[i].g();S.qz=null;S.sh=0;S.pk=null;S.rd=null;draw();scrollTo(0,0)}
+function go(t){S.tab=t;if(t==3&&!S.rd){S.rd={n:1,ok:0,r:[],fin:0};S.qz=T[S.ti].g();S.pk=null;S.hint=0}draw();scrollTo(0,0)}
+function Q(o){return`<div class=dots>${[0,1,2,3,4].map(i=>`<i class="${S.rd.r[i]===1?'ok':S.rd.r[i]===0?'no':i==S.rd.n-1?'cur':''}"></i>`).join('')}</div><div class=qb>${o.q}</div>${o.gr||''}<div class="ch ${o.gch?'gch':''}">${o.ch.map((c,k)=>{let cl='';if(S.pk!=null)cl=k==o.i?'ok':k==S.pk?'no':'';return`<button class="opt ${cl}" onclick="pick(${k})"><b>${L[k]}</b><span>${c}</span></button>`}).join('')}</div>`}
+const ST=(a,n)=>a.slice(0,n).map((s,i)=>`<div class="s ${i==a.length-1?'fin':''}"><i>${i+1}</i><span>${s}</span></div>`).join(''),
+rows=(M,c)=>M.map(([a,b],i)=>`<div class=ln style="animation-delay:${i*.1}s"><span class=lb>${a||'·'}</span><span class=mt>${b}</span></div>`).join('');
+function view(){const t=T[S.ti],e=S.ex,z=S.qz,all=S.sh>=e.st.length;let h=`<div style="--c:${col()}"><button class=back onclick="S.ti=null;draw()">← All topics</button><div class=top><h2>${CH[t.c-1][1]} ${t.t}</h2><button class="btn alt" onclick="S.fs=${t.c};S.ti=null;draw()">📚 Ch ${t.c} formulas</button></div><div class=stp>${['🧠 Lesson','✏️ Example','🧮 TI-84','🎯 Your turn'].map((x,i)=>`<button class="${S.tab==i?'on':''}" onclick="go(${i})">${x}</button>`).join('')}</div><div class=pan>`;
+if(S.tab==0)h+=(TK[t.t]?`<div class=think>${TK[t.t]}</div>`:'')+`<div class=board><div class=bt>📝 ${t.t}</div>${rows(t.M)}</div><div class=row><button class=btn onclick=go(1)>Watch it solved →</button><button class="btn alt" onclick=go(2)>🧮 TI-84 tips</button></div>`;
+if(S.tab==1)h+=`<div class=bp><div class=qb>${e.q}</div>${e.gr||''}`+ST(e.st,S.sh)+(all&&e.gch?`<div class=msg>✅ The correct graph:</div>${e.ch[e.i]}`:'')+`<div class=row>${all?`<button class=btn onclick=go(3)>Now you try 🎯</button>`:`<button class=btn onclick="S.sh++;draw()">Next step ↓</button><button class="btn alt" onclick="S.sh=99;draw()">Show all</button>`}<button class="btn alt" onclick="S.ex=T[S.ti].g();S.sh=0;draw()">🔄 New example</button></div></div>`;
+if(S.tab==2){const tips=TP[t.t]||TIG;h+=`<div class=ti><div class=bt style="color:#9cff9c">🧮 TI-84 Plus · ${t.t}</div><div class=scr>NORMAL FLOAT AUTO REAL DEGREE<br>▮ Press the keys shown below</div>${tips.map((x,i)=>`<div class=tip><i>${i+1}</i><span>${x.replace(/\[([^\]]+)\]/g,'<kbd>$1</kbd>')}</span></div>`).join('')}<p style="opacity:.85;margin:10px 0 0">💡 <kbd>2nd</kbd> is the blue key, <kbd>ALPHA</kbd> the green key. Always check <kbd>MODE</kbd>: Degree for degrees, Radian for π angles.</p></div>`}
+if(S.tab==3){const d=S.rd;h+=`<div class=nb>`;
+if(d.fin){const st=d.ok>=5?3:d.ok>=4?2:d.ok>=3?1:0;h+=`<div class=res><div class=stars>${'⭐'.repeat(st)||'💪'}</div><h2>${d.ok} / 5 correct</h2><p>${st>1?'You crushed it! 🔥':st?'Nice work, topic mastered! ✅':'Review the lesson and try again, you’ve got this!'}</p><div class=row style="justify-content:center"><button class=btn onclick="S.rd=null;go(3)">Play again 🔄</button><button class="btn alt" onclick=go(0)>Review lesson</button>${S.ti<T.length-1?`<button class="btn alt" onclick="openT(S.ti+1)">Next topic →</button>`:''}</div></div>`}
+else{h+=`<div class=top><b>Question ${d.n} of 5</b><b>⭐ ${S.xp} XP · 🔥 ${S.streak}</b></div>`+Q(z);
+if(S.pk==null)h+=`<div class=row><button class="btn alt" onclick="S.hint=1;draw()">💡 Hint</button></div>${S.hint?`<div class=s><i>💡</i><span>${z.st[0]}</span></div>`:''}`;
+else{const ok=S.pk==z.i;h+=`<div class=msg style="color:var(--${ok?'ok':'no'})">${ok?'<span class=pop>🎉</span> Correct! +10 XP':'Almost! The answer is '+L[z.i]+'. Here’s how:'}</div>`+ST(z.st,99)+`<div class=row><button class=btn onclick=nextQ()>${d.n<5?'Next question →':'See results 🏁'}</button></div>`}}
+h+='</div>'}
+app.innerHTML=h+'</div></div>'}
+function nextQ(){const d=S.rd;if(d.n>=5){d.fin=1;if(d.ok>=3)S.done[S.ti]=1;if(d.ok==5)S.xp+=20;if(d.ok>=3)burst()}else{d.n++;S.qz=T[S.ti].g();S.pk=null;S.hint=0}draw()}
+function pick(k){if(S.pk!=null)return;S.pk=k;const ok=k==S.qz.i;S.rd.r[S.rd.n-1]=ok?1:0;if(ok){S.rd.ok++;S.xp+=10;S.streak++}else S.streak=0;draw();if(ok)burst()}
+function sheet(){const c=S.fs,sec=i=>`<div class=board style="--c:${CH[i][2]};margin-bottom:14px"><div class=bt>${CH[i][1]} Chapter ${i+1} · ${CH[i][0]}</div>${rows(FM[i])}</div>`;
+app.innerHTML=`<button class=back onclick="S.fs=null;draw()">← Home</button><h2 style="margin:0">📚 Formula sheets</h2><div class=stp style="--c:#7c5cff;flex-wrap:wrap">${['All chapters',...CH.map((x,i)=>'Ch '+(i+1))].map((x,i)=>`<button class="${c==i?'on':''}" onclick="S.fs=${i};draw()">${x}</button>`).join('')}</div>`+(c==0?FM.map((_,i)=>sec(i)).join(''):sec(c-1))}
+draw();
+</script></body></html>
